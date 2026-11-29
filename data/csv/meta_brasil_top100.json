@@ -117,18 +117,11 @@
             "rank": 13
         },
         {
-            "tag": "#U2QCGCGJV",
-            "name": "『PHX』Luiz™",
-            "expLevel": 75,
-            "eloRating": 3056,
-            "rank": 14
-        },
-        {
             "tag": "#PLCGGYU99",
             "name": "Alemão",
             "expLevel": 88,
             "eloRating": 3052,
-            "rank": 15,
+            "rank": 14,
             "clan": {
                 "tag": "#RYCGYQYP",
                 "name": "Gestão LiFe",
@@ -140,11 +133,23 @@
             "name": "Maia",
             "expLevel": 85,
             "eloRating": 3051,
-            "rank": 16,
+            "rank": 15,
             "clan": {
                 "tag": "#Q9QPPGGG",
                 "name": "NoA",
                 "badgeId": 16000009
+            }
+        },
+        {
+            "tag": "#U90JGV0Q",
+            "name": "⭐️Markin91_",
+            "expLevel": 80,
+            "eloRating": 3030,
+            "rank": 16,
+            "clan": {
+                "tag": "#G89QUY2P",
+                "name": "GUERREIROS PT",
+                "badgeId": 16000058
             }
         },
         {
@@ -155,11 +160,18 @@
             "rank": 17
         },
         {
+            "tag": "#U2QCGCGJV",
+            "name": "『PHX』Luiz™",
+            "expLevel": 75,
+            "eloRating": 3027,
+            "rank": 18
+        },
+        {
             "tag": "#V2LR8GP9C",
             "name": "Storm✨葉様派",
             "expLevel": 60,
             "eloRating": 3027,
-            "rank": 18,
+            "rank": 19,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -171,30 +183,18 @@
             "name": "ᴮᴬᴰʙᴏʏ ☦️",
             "expLevel": 80,
             "eloRating": 3027,
-            "rank": 19
+            "rank": 20
         },
         {
             "tag": "#VYGR2GUV9",
             "name": "Rafinha Prime ☠",
             "expLevel": 72,
             "eloRating": 3022,
-            "rank": 20,
+            "rank": 21,
             "clan": {
                 "tag": "#QUY202GQ",
                 "name": "Master War",
                 "badgeId": 16000009
-            }
-        },
-        {
-            "tag": "#U90JGV0Q",
-            "name": "⭐️Markin91_",
-            "expLevel": 80,
-            "eloRating": 3020,
-            "rank": 21,
-            "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
-                "badgeId": 16000058
             }
         },
         {
@@ -234,23 +234,23 @@
             }
         },
         {
+            "tag": "#290VGG28",
+            "name": "YT PedroTm CR",
+            "expLevel": 84,
+            "eloRating": 3003,
+            "rank": 25
+        },
+        {
             "tag": "#20Y0GGGUP2",
             "name": "加急Sinistro™",
             "expLevel": 64,
-            "eloRating": 3007,
-            "rank": 25,
+            "eloRating": 2984,
+            "rank": 26,
             "clan": {
                 "tag": "#L9VRJ",
                 "name": "Calalas España",
                 "badgeId": 16000161
             }
-        },
-        {
-            "tag": "#290VGG28",
-            "name": "YT PedroTm CR",
-            "expLevel": 84,
-            "eloRating": 3003,
-            "rank": 26
         },
         {
             "tag": "#C8U0QJGQC",
@@ -327,23 +327,23 @@
             }
         },
         {
-            "tag": "#LJG08RY9",
-            "name": "I8Soneca",
-            "expLevel": 82,
-            "eloRating": 2908,
-            "rank": 34
-        },
-        {
             "tag": "#VR2UR2UYL",
             "name": "✨火王BaTman✨",
             "expLevel": 58,
-            "eloRating": 2900,
-            "rank": 35,
+            "eloRating": 2910,
+            "rank": 34,
             "clan": {
                 "tag": "#JL2CPU28",
                 "name": "NoctynFyre",
                 "badgeId": 16000003
             }
+        },
+        {
+            "tag": "#LJG08RY9",
+            "name": "I8Soneca",
+            "expLevel": 82,
+            "eloRating": 2908,
+            "rank": 35
         },
         {
             "tag": "#8LQLJJLCY",
@@ -823,7 +823,7 @@
             "tag": "#UULLUCQPL",
             "name": "⚡Đ₳Ɽ₭❄️奶茶神",
             "expLevel": 66,
-            "eloRating": 2588,
+            "eloRating": 2587,
             "rank": 78,
             "clan": {
                 "tag": "#Y8U9VLJJ",
@@ -1101,5 +1101,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-11-29T07:53:34"
+    "collected_at": "2026-11-29T08:24:57"
 }
