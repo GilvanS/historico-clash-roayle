@@ -540,7 +540,7 @@
             "tag": "#20UGVRP2CY",
             "name": "sweet 暗い夜✨",
             "expLevel": 60,
-            "eloRating": 2788,
+            "eloRating": 2782,
             "rank": 54,
             "clan": {
                 "tag": "#GGPUYRQC",
@@ -767,30 +767,23 @@
             }
         },
         {
-            "tag": "#202CV0G8PR",
-            "name": "ian000",
-            "expLevel": 68,
-            "eloRating": 2701,
-            "rank": 74,
-            "clan": {
-                "tag": "#RPYPPLJP",
-                "name": "Os Outliers",
-                "badgeId": 16000028
-            }
-        },
-        {
             "tag": "#92LCLJ229",
             "name": "Ewerton DSM™️",
             "expLevel": 75,
             "eloRating": 2696,
-            "rank": 75
+            "rank": 74,
+            "clan": {
+                "tag": "#Q9QPPGGG",
+                "name": "NoA",
+                "badgeId": 16000009
+            }
         },
         {
             "tag": "#888GQ8QLU",
             "name": "⚡️MaTheus⚡️™️",
             "expLevel": 44,
             "eloRating": 2694,
-            "rank": 76,
+            "rank": 75,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -802,14 +795,14 @@
             "name": "birulinha",
             "expLevel": 81,
             "eloRating": 2693,
-            "rank": 77
+            "rank": 76
         },
         {
             "tag": "#C88PQCJQ",
             "name": "L.A",
             "expLevel": 47,
             "eloRating": 2683,
-            "rank": 78,
+            "rank": 77,
             "clan": {
                 "tag": "#GRJC20CP",
                 "name": "NOVA STORMS",
@@ -821,7 +814,7 @@
             "name": "Marcøs",
             "expLevel": 78,
             "eloRating": 2675,
-            "rank": 79,
+            "rank": 78,
             "clan": {
                 "tag": "#GLULRRYQ",
                 "name": "BloodRiver",
@@ -833,7 +826,7 @@
             "name": "Nando xs",
             "expLevel": 78,
             "eloRating": 2648,
-            "rank": 80,
+            "rank": 79,
             "clan": {
                 "tag": "#GCQL8JVG",
                 "name": "⚔️ Legião Fênix",
@@ -845,7 +838,7 @@
             "name": "Red John",
             "expLevel": 19,
             "eloRating": 2647,
-            "rank": 81,
+            "rank": 80,
             "clan": {
                 "tag": "#GRVG8YC8",
                 "name": ":)",
@@ -857,7 +850,7 @@
             "name": "MOURA77.CR",
             "expLevel": 56,
             "eloRating": 2647,
-            "rank": 82,
+            "rank": 81,
             "clan": {
                 "tag": "#GJUR2J2P",
                 "name": "Moura❤️Vic",
@@ -869,7 +862,19 @@
             "name": "Kilhard CR",
             "expLevel": 79,
             "eloRating": 2643,
-            "rank": 83
+            "rank": 82
+        },
+        {
+            "tag": "#202CV0G8PR",
+            "name": "ian000",
+            "expLevel": 68,
+            "eloRating": 2637,
+            "rank": 83,
+            "clan": {
+                "tag": "#RPYPPLJP",
+                "name": "Os Outliers",
+                "badgeId": 16000028
+            }
         },
         {
             "tag": "#UR90J2YUU",
@@ -1071,5 +1076,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-01T03:04:20"
+    "collected_at": "2026-12-01T03:24:47"
 }
