@@ -5,11 +5,16 @@
             "name": "Paradise",
             "expLevel": 72,
             "eloRating": 1606,
-            "rank": 1
+            "rank": 1,
+            "clan": {
+                "tag": "#GGJ98L0G",
+                "name": "império royale",
+                "badgeId": 16000058
+            }
         }
     ],
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-08T14:36:33"
+    "collected_at": "2026-12-08T18:06:39"
 }
