@@ -11,7 +11,7 @@
             "tag": "#J0JQURGQ",
             "name": "TTK LORDFIRE",
             "expLevel": 78,
-            "eloRating": 1840,
+            "eloRating": 1845,
             "rank": 2,
             "clan": {
                 "tag": "#G998RJQC",
@@ -20,11 +20,23 @@
             }
         },
         {
+            "tag": "#22228QRPUU",
+            "name": "Japanenoki Goat",
+            "expLevel": 28,
+            "eloRating": 1810,
+            "rank": 3,
+            "clan": {
+                "tag": "#YR8YRJ9P",
+                "name": "Japa_eSport",
+                "badgeId": 16000121
+            }
+        },
+        {
             "tag": "#V8Q2R8UYR",
             "name": "Code: Bielvinis",
             "expLevel": 77,
             "eloRating": 1792,
-            "rank": 3,
+            "rank": 4,
             "clan": {
                 "tag": "#RRLGUP0L",
                 "name": "Brasil Busters",
@@ -36,7 +48,7 @@
             "name": "Prince™",
             "expLevel": 80,
             "eloRating": 1768,
-            "rank": 4,
+            "rank": 5,
             "clan": {
                 "tag": "#QYLCJ09J",
                 "name": "Space E-Sports",
@@ -48,14 +60,14 @@
             "name": "Goat Japa",
             "expLevel": 40,
             "eloRating": 1741,
-            "rank": 5
+            "rank": 6
         },
         {
             "tag": "#PVVC9J0YC",
             "name": "Paradise",
             "expLevel": 72,
             "eloRating": 1606,
-            "rank": 6,
+            "rank": 7,
             "clan": {
                 "tag": "#GGJ98L0G",
                 "name": "império royale",
@@ -66,5 +78,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-09T09:21:26"
+    "collected_at": "2026-12-09T11:15:17"
 }
