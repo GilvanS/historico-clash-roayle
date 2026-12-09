@@ -1,11 +1,23 @@
 {
     "items": [
         {
+            "tag": "#V8Q2R8UYR",
+            "name": "Code: Bielvinis",
+            "expLevel": 77,
+            "eloRating": 1792,
+            "rank": 1,
+            "clan": {
+                "tag": "#RRLGUP0L",
+                "name": "Brasil Busters",
+                "badgeId": 16000058
+            }
+        },
+        {
             "tag": "#PVVC9J0YC",
             "name": "Paradise",
             "expLevel": 72,
             "eloRating": 1606,
-            "rank": 1,
+            "rank": 2,
             "clan": {
                 "tag": "#GGJ98L0G",
                 "name": "império royale",
@@ -16,5 +28,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-08T21:31:42"
+    "collected_at": "2026-12-08T21:59:27"
 }
