@@ -168,11 +168,23 @@
             }
         },
         {
+            "tag": "#JPRYPGJVR",
+            "name": "JV",
+            "expLevel": 72,
+            "eloRating": 1664,
+            "rank": 17,
+            "clan": {
+                "tag": "#GCVPR90U",
+                "name": "FC Oficial",
+                "badgeId": 16000058
+            }
+        },
+        {
             "tag": "#22228QRPUU",
             "name": "Japanenoki Goat",
             "expLevel": 28,
             "eloRating": 1661,
-            "rank": 17,
+            "rank": 18,
             "clan": {
                 "tag": "#YR8YRJ9P",
                 "name": "Japa_eSport",
@@ -184,7 +196,7 @@
             "name": "meu nome é bond",
             "expLevel": 74,
             "eloRating": 1656,
-            "rank": 18,
+            "rank": 19,
             "clan": {
                 "tag": "#GV2CV8RY",
                 "name": "Lágrimas de Fé",
@@ -196,21 +208,21 @@
             "name": "Van Astrea",
             "expLevel": 78,
             "eloRating": 1615,
-            "rank": 19
+            "rank": 20
         },
         {
             "tag": "#PVVC9J0YC",
             "name": "Paradise",
             "expLevel": 72,
             "eloRating": 1606,
-            "rank": 20
+            "rank": 21
         },
         {
             "tag": "#9QPJULGUC",
             "name": "2.6 GOD ✨",
             "expLevel": 62,
-            "eloRating": 1589,
-            "rank": 21,
+            "eloRating": 1563,
+            "rank": 22,
             "clan": {
                 "tag": "#RPVPURRJ",
                 "name": "QuantuM FluX",
@@ -221,5 +233,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-10T08:02:36"
+    "collected_at": "2026-12-10T08:32:16"
 }
