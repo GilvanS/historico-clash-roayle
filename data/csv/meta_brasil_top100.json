@@ -144,11 +144,23 @@
             "rank": 14
         },
         {
+            "tag": "#L08YL80YC",
+            "name": "Iago viniii",
+            "expLevel": 65,
+            "eloRating": 1687,
+            "rank": 15,
+            "clan": {
+                "tag": "#GGJ98L0G",
+                "name": "império royale",
+                "badgeId": 16000058
+            }
+        },
+        {
             "tag": "#P8YYYLVY",
             "name": "ADELSONLENDÁRIO",
             "expLevel": 78,
             "eloRating": 1664,
-            "rank": 15,
+            "rank": 16,
             "clan": {
                 "tag": "#GRJC20CP",
                 "name": "NOVA STORMS",
@@ -160,7 +172,7 @@
             "name": "Japanenoki Goat",
             "expLevel": 28,
             "eloRating": 1661,
-            "rank": 16,
+            "rank": 17,
             "clan": {
                 "tag": "#YR8YRJ9P",
                 "name": "Japa_eSport",
@@ -172,7 +184,7 @@
             "name": "meu nome é bond",
             "expLevel": 74,
             "eloRating": 1656,
-            "rank": 17,
+            "rank": 18,
             "clan": {
                 "tag": "#GV2CV8RY",
                 "name": "Lágrimas de Fé",
@@ -184,42 +196,30 @@
             "name": "Van Astrea",
             "expLevel": 78,
             "eloRating": 1615,
-            "rank": 18
+            "rank": 19
         },
         {
             "tag": "#PVVC9J0YC",
             "name": "Paradise",
             "expLevel": 72,
             "eloRating": 1606,
-            "rank": 19
+            "rank": 20
         },
         {
             "tag": "#9QPJULGUC",
             "name": "2.6 GOD ✨",
             "expLevel": 62,
             "eloRating": 1589,
-            "rank": 20,
+            "rank": 21,
             "clan": {
                 "tag": "#RPVPURRJ",
                 "name": "QuantuM FluX",
                 "badgeId": 16000011
-            }
-        },
-        {
-            "tag": "#L08YL80YC",
-            "name": "Iago viniii",
-            "expLevel": 65,
-            "eloRating": 1575,
-            "rank": 21,
-            "clan": {
-                "tag": "#GGJ98L0G",
-                "name": "império royale",
-                "badgeId": 16000058
             }
         }
     ],
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-10T04:11:41"
+    "collected_at": "2026-12-10T04:53:24"
 }
