@@ -87,23 +87,11 @@
             }
         },
         {
-            "tag": "#CVJ89V8Q8",
-            "name": "Cench Cassio",
-            "expLevel": 70,
-            "eloRating": 1824,
-            "rank": 9,
-            "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#8GL889GJ8",
             "name": "Urubu dupix",
             "expLevel": 78,
             "eloRating": 1811,
-            "rank": 10,
+            "rank": 9,
             "clan": {
                 "tag": "#RRLGUP0L",
                 "name": "Brasil Busters",
@@ -115,10 +103,22 @@
             "name": "Code: Bielvinis",
             "expLevel": 77,
             "eloRating": 1792,
-            "rank": 11,
+            "rank": 10,
             "clan": {
                 "tag": "#RRLGUP0L",
                 "name": "Brasil Busters",
+                "badgeId": 16000058
+            }
+        },
+        {
+            "tag": "#CVJ89V8Q8",
+            "name": "Cench Cassio",
+            "expLevel": 70,
+            "eloRating": 1789,
+            "rank": 11,
+            "clan": {
+                "tag": "#G89QUY2P",
+                "name": "GUERREIROS PT",
                 "badgeId": 16000058
             }
         },
@@ -166,34 +166,34 @@
             "rank": 15
         },
         {
-            "tag": "#9U02VG0U2",
-            "name": "shadow is back",
-            "expLevel": 65,
-            "eloRating": 1735,
-            "rank": 16,
-            "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#QPY990C",
             "name": "Dav¡ Macedo",
             "expLevel": 73,
             "eloRating": 1725,
-            "rank": 17
+            "rank": 16
         },
         {
             "tag": "#9GP0CLLJP",
             "name": "Alpha✨卡洛斯",
             "expLevel": 76,
             "eloRating": 1720,
-            "rank": 18,
+            "rank": 17,
             "clan": {
                 "tag": "#JL9U9CVQ",
                 "name": "Boosted",
                 "badgeId": 16000134
+            }
+        },
+        {
+            "tag": "#9U02VG0U2",
+            "name": "shadow is back",
+            "expLevel": 65,
+            "eloRating": 1704,
+            "rank": 18,
+            "clan": {
+                "tag": "#G89QUY2P",
+                "name": "GUERREIROS PT",
+                "badgeId": 16000058
             }
         },
         {
@@ -221,23 +221,11 @@
             }
         },
         {
-            "tag": "#L08YL80YC",
-            "name": "Iago viniii",
-            "expLevel": 65,
-            "eloRating": 1668,
-            "rank": 21,
-            "clan": {
-                "tag": "#RPVPURRJ",
-                "name": "QuantuM FluX",
-                "badgeId": 16000011
-            }
-        },
-        {
             "tag": "#JPRYPGJVR",
             "name": "JV",
             "expLevel": 72,
             "eloRating": 1664,
-            "rank": 22,
+            "rank": 21,
             "clan": {
                 "tag": "#GCVPR90U",
                 "name": "FC Oficial",
@@ -249,7 +237,7 @@
             "name": "Japanenoki Goat",
             "expLevel": 28,
             "eloRating": 1661,
-            "rank": 23,
+            "rank": 22,
             "clan": {
                 "tag": "#YR8YRJ9P",
                 "name": "Japa_eSport",
@@ -261,11 +249,23 @@
             "name": "meu nome é bond",
             "expLevel": 74,
             "eloRating": 1656,
-            "rank": 24,
+            "rank": 23,
             "clan": {
                 "tag": "#GV2CV8RY",
                 "name": "Lágrimas de Fé",
                 "badgeId": 16000050
+            }
+        },
+        {
+            "tag": "#L08YL80YC",
+            "name": "Iago viniii",
+            "expLevel": 65,
+            "eloRating": 1641,
+            "rank": 24,
+            "clan": {
+                "tag": "#RPVPURRJ",
+                "name": "QuantuM FluX",
+                "badgeId": 16000011
             }
         },
         {
@@ -322,5 +322,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-10T14:10:40"
+    "collected_at": "2026-12-10T14:39:17"
 }
