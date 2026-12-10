@@ -20,23 +20,23 @@
             "rank": 2
         },
         {
-            "tag": "#GJ2L2QQP9",
-            "name": "Lamine yamal 友ッ",
-            "expLevel": 81,
-            "eloRating": 1909,
-            "rank": 3,
-            "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#290VGG28",
             "name": "YT PedroTm CR",
             "expLevel": 84,
             "eloRating": 1896,
-            "rank": 4
+            "rank": 3
+        },
+        {
+            "tag": "#2GQUJJCUQ",
+            "name": "I.LORDFIRE.I",
+            "expLevel": 82,
+            "eloRating": 1896,
+            "rank": 4,
+            "clan": {
+                "tag": "#QCGJ0VYU",
+                "name": "Cross Guild",
+                "badgeId": 16000060
+            }
         },
         {
             "tag": "#8CGPYYCVV",
@@ -94,15 +94,15 @@
             }
         },
         {
-            "tag": "#9QPJULGUC",
-            "name": "2.6 GOD ✨",
-            "expLevel": 62,
-            "eloRating": 1767,
+            "tag": "#GJ2L2QQP9",
+            "name": "Lamine yamal 友ッ",
+            "expLevel": 81,
+            "eloRating": 1741,
             "rank": 10,
             "clan": {
-                "tag": "#RPVPURRJ",
-                "name": "QuantuM FluX",
-                "badgeId": 16000011
+                "tag": "#G89QUY2P",
+                "name": "GUERREIROS PT",
+                "badgeId": 16000058
             }
         },
         {
@@ -128,27 +128,15 @@
             "tag": "#8GL889GJ8",
             "name": "Urubu dupix",
             "expLevel": 78,
-            "eloRating": 1706,
+            "eloRating": 1725,
             "rank": 13
-        },
-        {
-            "tag": "#22228QRPUU",
-            "name": "Japanenoki Goat",
-            "expLevel": 28,
-            "eloRating": 1684,
-            "rank": 14,
-            "clan": {
-                "tag": "#YR8YRJ9P",
-                "name": "Japa_eSport",
-                "badgeId": 16000121
-            }
         },
         {
             "tag": "#L99PU999R",
             "name": "meu nome é bond",
             "expLevel": 74,
             "eloRating": 1656,
-            "rank": 15,
+            "rank": 14,
             "clan": {
                 "tag": "#GV2CV8RY",
                 "name": "Lágrimas de Fé",
@@ -156,10 +144,22 @@
             }
         },
         {
+            "tag": "#22228QRPUU",
+            "name": "Japanenoki Goat",
+            "expLevel": 28,
+            "eloRating": 1654,
+            "rank": 15,
+            "clan": {
+                "tag": "#YR8YRJ9P",
+                "name": "Japa_eSport",
+                "badgeId": 16000121
+            }
+        },
+        {
             "tag": "#2PRRVJLG9",
             "name": "Van Astrea",
             "expLevel": 78,
-            "eloRating": 1636,
+            "eloRating": 1615,
             "rank": 16
         },
         {
@@ -170,11 +170,23 @@
             "rank": 17
         },
         {
+            "tag": "#9QPJULGUC",
+            "name": "2.6 GOD ✨",
+            "expLevel": 62,
+            "eloRating": 1560,
+            "rank": 18,
+            "clan": {
+                "tag": "#RPVPURRJ",
+                "name": "QuantuM FluX",
+                "badgeId": 16000011
+            }
+        },
+        {
             "tag": "#L08YL80YC",
             "name": "Iago viniii",
             "expLevel": 65,
-            "eloRating": 1543,
-            "rank": 18,
+            "eloRating": 1350,
+            "rank": 19,
             "clan": {
                 "tag": "#GGJ98L0G",
                 "name": "império royale",
@@ -185,5 +197,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-09T22:43:07"
+    "collected_at": "2026-12-10T00:31:47"
 }
