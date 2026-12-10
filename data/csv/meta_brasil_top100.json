@@ -85,7 +85,7 @@
             "tag": "#P9VUPGCLL",
             "name": "Ruivo❤️Demon",
             "expLevel": 82,
-            "eloRating": 1744,
+            "eloRating": 1773,
             "rank": 9,
             "clan": {
                 "tag": "#QV0LCYLL",
@@ -94,18 +94,30 @@
             }
         },
         {
+            "tag": "#9QPJULGUC",
+            "name": "2.6 GOD ✨",
+            "expLevel": 62,
+            "eloRating": 1767,
+            "rank": 10,
+            "clan": {
+                "tag": "#RPVPURRJ",
+                "name": "QuantuM FluX",
+                "badgeId": 16000011
+            }
+        },
+        {
             "tag": "#8GU288URU",
             "name": "Natsu",
             "expLevel": 40,
             "eloRating": 1741,
-            "rank": 10
+            "rank": 11
         },
         {
             "tag": "#9PQQJR22",
             "name": "Prince™",
             "expLevel": 80,
             "eloRating": 1740,
-            "rank": 11,
+            "rank": 12,
             "clan": {
                 "tag": "#QYLCJ09J",
                 "name": "Space E-Sports",
@@ -117,14 +129,14 @@
             "name": "Urubu dupix",
             "expLevel": 78,
             "eloRating": 1706,
-            "rank": 12
+            "rank": 13
         },
         {
             "tag": "#22228QRPUU",
             "name": "Japanenoki Goat",
             "expLevel": 28,
             "eloRating": 1684,
-            "rank": 13,
+            "rank": 14,
             "clan": {
                 "tag": "#YR8YRJ9P",
                 "name": "Japa_eSport",
@@ -136,23 +148,11 @@
             "name": "meu nome é bond",
             "expLevel": 74,
             "eloRating": 1656,
-            "rank": 14,
+            "rank": 15,
             "clan": {
                 "tag": "#GV2CV8RY",
                 "name": "Lágrimas de Fé",
                 "badgeId": 16000050
-            }
-        },
-        {
-            "tag": "#9QPJULGUC",
-            "name": "2.6 GOD ✨",
-            "expLevel": 62,
-            "eloRating": 1650,
-            "rank": 15,
-            "clan": {
-                "tag": "#RPVPURRJ",
-                "name": "QuantuM FluX",
-                "badgeId": 16000011
             }
         },
         {
@@ -185,5 +185,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-09T22:19:34"
+    "collected_at": "2026-12-09T22:43:07"
 }
