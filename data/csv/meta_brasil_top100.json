@@ -82,18 +82,30 @@
             }
         },
         {
+            "tag": "#P9VUPGCLL",
+            "name": "Ruivo❤️Demon",
+            "expLevel": 82,
+            "eloRating": 1744,
+            "rank": 9,
+            "clan": {
+                "tag": "#QV0LCYLL",
+                "name": "Wizards IL",
+                "badgeId": 16000058
+            }
+        },
+        {
             "tag": "#8GU288URU",
             "name": "Natsu",
             "expLevel": 40,
             "eloRating": 1741,
-            "rank": 9
+            "rank": 10
         },
         {
             "tag": "#9PQQJR22",
             "name": "Prince™",
             "expLevel": 80,
             "eloRating": 1740,
-            "rank": 10,
+            "rank": 11,
             "clan": {
                 "tag": "#QYLCJ09J",
                 "name": "Space E-Sports",
@@ -101,11 +113,18 @@
             }
         },
         {
+            "tag": "#8GL889GJ8",
+            "name": "Urubu dupix",
+            "expLevel": 78,
+            "eloRating": 1706,
+            "rank": 12
+        },
+        {
             "tag": "#22228QRPUU",
             "name": "Japanenoki Goat",
             "expLevel": 28,
             "eloRating": 1684,
-            "rank": 11,
+            "rank": 13,
             "clan": {
                 "tag": "#YR8YRJ9P",
                 "name": "Japa_eSport",
@@ -113,18 +132,11 @@
             }
         },
         {
-            "tag": "#8GL889GJ8",
-            "name": "Urubu dupix",
-            "expLevel": 78,
-            "eloRating": 1678,
-            "rank": 12
-        },
-        {
             "tag": "#L99PU999R",
             "name": "meu nome é bond",
             "expLevel": 74,
             "eloRating": 1656,
-            "rank": 13,
+            "rank": 14,
             "clan": {
                 "tag": "#GV2CV8RY",
                 "name": "Lágrimas de Fé",
@@ -132,30 +144,11 @@
             }
         },
         {
-            "tag": "#2PRRVJLG9",
-            "name": "Van Astrea",
-            "expLevel": 78,
-            "eloRating": 1636,
-            "rank": 14
-        },
-        {
-            "tag": "#PVVC9J0YC",
-            "name": "Paradise",
-            "expLevel": 72,
-            "eloRating": 1606,
-            "rank": 15,
-            "clan": {
-                "tag": "#GGJ98L0G",
-                "name": "império royale",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#9QPJULGUC",
             "name": "2.6 GOD ✨",
             "expLevel": 62,
-            "eloRating": 1595,
-            "rank": 16,
+            "eloRating": 1650,
+            "rank": 15,
             "clan": {
                 "tag": "#RPVPURRJ",
                 "name": "QuantuM FluX",
@@ -163,11 +156,25 @@
             }
         },
         {
+            "tag": "#2PRRVJLG9",
+            "name": "Van Astrea",
+            "expLevel": 78,
+            "eloRating": 1636,
+            "rank": 16
+        },
+        {
+            "tag": "#PVVC9J0YC",
+            "name": "Paradise",
+            "expLevel": 72,
+            "eloRating": 1606,
+            "rank": 17
+        },
+        {
             "tag": "#L08YL80YC",
             "name": "Iago viniii",
             "expLevel": 65,
-            "eloRating": 1558,
-            "rank": 17,
+            "eloRating": 1543,
+            "rank": 18,
             "clan": {
                 "tag": "#GGJ98L0G",
                 "name": "império royale",
@@ -178,5 +185,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-09T20:53:39"
+    "collected_at": "2026-12-09T22:19:34"
 }
