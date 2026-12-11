@@ -180,11 +180,23 @@
             }
         },
         {
+            "tag": "#9PQQJR22",
+            "name": "Prince™",
+            "expLevel": 80,
+            "eloRating": 1824,
+            "rank": 18,
+            "clan": {
+                "tag": "#QYLCJ09J",
+                "name": "Space E-Sports",
+                "badgeId": 16000058
+            }
+        },
+        {
             "tag": "#2R09LUYPQ",
             "name": "Lucas.xit✨之安神",
             "expLevel": 80,
             "eloRating": 1818,
-            "rank": 18,
+            "rank": 19,
             "clan": {
                 "tag": "#RYPUCRYV",
                 "name": "Double⚡️Prince",
@@ -196,7 +208,7 @@
             "name": "《 K.LDS 》",
             "expLevel": 78,
             "eloRating": 1810,
-            "rank": 19,
+            "rank": 20,
             "clan": {
                 "tag": "#GQ9Q89JG",
                 "name": "Nova BR™",
@@ -208,22 +220,10 @@
             "name": "Lamine yamal 友ッ",
             "expLevel": 81,
             "eloRating": 1803,
-            "rank": 20,
+            "rank": 21,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
-                "badgeId": 16000058
-            }
-        },
-        {
-            "tag": "#9PQQJR22",
-            "name": "Prince™",
-            "expLevel": 80,
-            "eloRating": 1799,
-            "rank": 21,
-            "clan": {
-                "tag": "#QYLCJ09J",
-                "name": "Space E-Sports",
                 "badgeId": 16000058
             }
         },
@@ -796,5 +796,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-11T06:39:26"
+    "collected_at": "2026-12-11T07:03:54"
 }
