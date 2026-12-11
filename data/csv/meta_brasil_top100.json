@@ -252,23 +252,11 @@
             }
         },
         {
-            "tag": "#8CQVYY9PG",
-            "name": "YT ⚡SamHeяø⚡",
-            "expLevel": 81,
-            "eloRating": 1780,
-            "rank": 24,
-            "clan": {
-                "tag": "#J9JL2VCY",
-                "name": "Biga",
-                "badgeId": 16000108
-            }
-        },
-        {
             "tag": "#2VLULPGL0",
             "name": "Clickety-Mick",
             "expLevel": 65,
             "eloRating": 1768,
-            "rank": 25,
+            "rank": 24,
             "clan": {
                 "tag": "#YLC289CY",
                 "name": "Uncut Gems",
@@ -280,7 +268,7 @@
             "name": "Tanjo, o anjo",
             "expLevel": 83,
             "eloRating": 1767,
-            "rank": 26,
+            "rank": 25,
             "clan": {
                 "tag": "#GJPJJPYP",
                 "name": "BIM",
@@ -292,11 +280,23 @@
             "name": "Mr Dubstep",
             "expLevel": 90,
             "eloRating": 1761,
-            "rank": 27,
+            "rank": 26,
             "clan": {
                 "tag": "#GJLPJLPV",
                 "name": "TOXICAL",
                 "badgeId": 16000179
+            }
+        },
+        {
+            "tag": "#8CQVYY9PG",
+            "name": "YT ⚡SamHeяø⚡",
+            "expLevel": 81,
+            "eloRating": 1752,
+            "rank": 27,
+            "clan": {
+                "tag": "#J9JL2VCY",
+                "name": "Biga",
+                "badgeId": 16000108
             }
         },
         {
@@ -796,5 +796,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-11T08:06:30"
+    "collected_at": "2026-12-11T08:35:21"
 }
