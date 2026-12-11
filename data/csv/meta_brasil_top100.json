@@ -187,11 +187,23 @@
             }
         },
         {
+            "tag": "#PG8CULUCU",
+            "name": "《 K.LDS 》",
+            "expLevel": 78,
+            "eloRating": 1810,
+            "rank": 19,
+            "clan": {
+                "tag": "#GQ9Q89JG",
+                "name": "Nova BR™",
+                "badgeId": 16000058
+            }
+        },
+        {
             "tag": "#GJ2L2QQP9",
             "name": "Lamine yamal 友ッ",
             "expLevel": 81,
             "eloRating": 1803,
-            "rank": 19,
+            "rank": 20,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -203,7 +215,7 @@
             "name": "Prince™",
             "expLevel": 80,
             "eloRating": 1799,
-            "rank": 20,
+            "rank": 21,
             "clan": {
                 "tag": "#QYLCJ09J",
                 "name": "Space E-Sports",
@@ -215,7 +227,7 @@
             "name": "™️⚡️ILM©️®️NK♑️",
             "expLevel": 87,
             "eloRating": 1792,
-            "rank": 21,
+            "rank": 22,
             "clan": {
                 "tag": "#CUPQC88",
                 "name": "ILLUMINATI",
@@ -227,14 +239,14 @@
             "name": "Urubu dupix",
             "expLevel": 78,
             "eloRating": 1782,
-            "rank": 22
+            "rank": 23
         },
         {
             "tag": "#8CQVYY9PG",
             "name": "YT ⚡SamHeяø⚡",
             "expLevel": 81,
             "eloRating": 1780,
-            "rank": 23,
+            "rank": 24,
             "clan": {
                 "tag": "#J9JL2VCY",
                 "name": "Biga",
@@ -246,7 +258,7 @@
             "name": "Clickety-Mick",
             "expLevel": 65,
             "eloRating": 1768,
-            "rank": 24,
+            "rank": 25,
             "clan": {
                 "tag": "#YLC289CY",
                 "name": "Uncut Gems",
@@ -258,7 +270,7 @@
             "name": "Tanjo, o anjo",
             "expLevel": 83,
             "eloRating": 1767,
-            "rank": 25,
+            "rank": 26,
             "clan": {
                 "tag": "#GJPJJPYP",
                 "name": "BIM",
@@ -270,23 +282,11 @@
             "name": "Mr Dubstep",
             "expLevel": 90,
             "eloRating": 1761,
-            "rank": 26,
+            "rank": 27,
             "clan": {
                 "tag": "#GJLPJLPV",
                 "name": "TOXICAL",
                 "badgeId": 16000179
-            }
-        },
-        {
-            "tag": "#PG8CULUCU",
-            "name": "《 K.LDS 》",
-            "expLevel": 78,
-            "eloRating": 1754,
-            "rank": 27,
-            "clan": {
-                "tag": "#GQ9Q89JG",
-                "name": "Nova BR™",
-                "badgeId": 16000058
             }
         },
         {
@@ -774,7 +774,7 @@
             "tag": "#L08YL80YC",
             "name": "Iago viniii",
             "expLevel": 65,
-            "eloRating": 1419,
+            "eloRating": 1395,
             "rank": 71,
             "clan": {
                 "tag": "#RPVPURRJ",
@@ -786,5 +786,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-11T05:24:27"
+    "collected_at": "2026-12-11T05:46:03"
 }
