@@ -88,7 +88,12 @@
             "name": "SAE",
             "expLevel": 85,
             "eloRating": 1888,
-            "rank": 10
+            "rank": 10,
+            "clan": {
+                "tag": "#QVL8RYCV",
+                "name": "Os Invencíveis",
+                "badgeId": 16000032
+            }
         },
         {
             "tag": "#C0CYVCVYC",
@@ -239,7 +244,12 @@
             "name": "Urubu dupix",
             "expLevel": 78,
             "eloRating": 1782,
-            "rank": 23
+            "rank": 23,
+            "clan": {
+                "tag": "#LYCYV999",
+                "name": "lendas do clash",
+                "badgeId": 16000028
+            }
         },
         {
             "tag": "#8CQVYY9PG",
@@ -774,7 +784,7 @@
             "tag": "#L08YL80YC",
             "name": "Iago viniii",
             "expLevel": 65,
-            "eloRating": 1395,
+            "eloRating": 1481,
             "rank": 71,
             "clan": {
                 "tag": "#RPVPURRJ",
@@ -786,5 +796,5 @@
     "paging": {
         "cursors": {}
     },
-    "collected_at": "2026-12-11T05:46:03"
+    "collected_at": "2026-12-11T06:26:47"
 }
