@@ -25,23 +25,11 @@
             }
         },
         {
-            "tag": "#L08YL80YC",
-            "name": "Iago viniii",
-            "expLevel": 65,
-            "eloRating": 2176,
-            "rank": 3,
-            "clan": {
-                "tag": "#R00C80JR",
-                "name": "The Darkness",
-                "badgeId": 16000032
-            }
-        },
-        {
             "tag": "#8UQ2UJ0CQ",
             "name": "ENTNAOF0DENEGO",
             "expLevel": 50,
-            "eloRating": 2166,
-            "rank": 4,
+            "eloRating": 2137,
+            "rank": 3,
             "clan": {
                 "tag": "#RPVURP20",
                 "name": "parapics",
@@ -53,7 +41,7 @@
             "name": "『PHX』Luiz™",
             "expLevel": 75,
             "eloRating": 2130,
-            "rank": 5,
+            "rank": 4,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -65,14 +53,26 @@
             "name": "I'm tired",
             "expLevel": 50,
             "eloRating": 2111,
-            "rank": 6
+            "rank": 5
         },
         {
             "tag": "#UPVQJVL98",
             "name": "santsx",
             "expLevel": 61,
             "eloRating": 2081,
-            "rank": 7
+            "rank": 6
+        },
+        {
+            "tag": "#L08YL80YC",
+            "name": "Iago viniii",
+            "expLevel": 65,
+            "eloRating": 2080,
+            "rank": 7,
+            "clan": {
+                "tag": "#R00C80JR",
+                "name": "The Darkness",
+                "badgeId": 16000032
+            }
         },
         {
             "tag": "#Y9RG9LU0",
@@ -785,11 +785,23 @@
             }
         },
         {
+            "tag": "#220RVC9",
+            "name": "Fenris✨Rapha",
+            "expLevel": 87,
+            "eloRating": 1805,
+            "rank": 73,
+            "clan": {
+                "tag": "#Q2JCV0JV",
+                "name": "WELL PLAYED",
+                "badgeId": 16000002
+            }
+        },
+        {
             "tag": "#82J20R8C",
             "name": "Davizinnrx",
             "expLevel": 87,
             "eloRating": 1804,
-            "rank": 73,
+            "rank": 74,
             "clan": {
                 "tag": "#29P2RYP",
                 "name": "Green team",
@@ -801,7 +813,7 @@
             "name": "TA ME TIRANDO?",
             "expLevel": 61,
             "eloRating": 1802,
-            "rank": 74,
+            "rank": 75,
             "clan": {
                 "tag": "#RVCPCCPQ",
                 "name": "Card Fury",
@@ -813,7 +825,7 @@
             "name": "JEAN MCR",
             "expLevel": 81,
             "eloRating": 1802,
-            "rank": 75,
+            "rank": 76,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -825,7 +837,7 @@
             "name": "DontDoDrugs",
             "expLevel": 47,
             "eloRating": 1801,
-            "rank": 76,
+            "rank": 77,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -837,14 +849,14 @@
             "name": "Garcezzz",
             "expLevel": 73,
             "eloRating": 1800,
-            "rank": 77
+            "rank": 78
         },
         {
             "tag": "#8YPYGU8JY",
             "name": "Limaa",
             "expLevel": 82,
             "eloRating": 1800,
-            "rank": 78,
+            "rank": 79,
             "clan": {
                 "tag": "#RY0UCPCU",
                 "name": "DWESS VERSE",
@@ -856,23 +868,11 @@
             "name": "Aqua",
             "expLevel": 80,
             "eloRating": 1799,
-            "rank": 79,
+            "rank": 80,
             "clan": {
                 "tag": "#2CRP0URJ",
                 "name": "OsDeSorte",
                 "badgeId": 16000170
-            }
-        },
-        {
-            "tag": "#20LJCPG9UU",
-            "name": "2.6 f2p",
-            "expLevel": 48,
-            "eloRating": 1798,
-            "rank": 80,
-            "clan": {
-                "tag": "#RRLGUP0L",
-                "name": "Brasil Busters",
-                "badgeId": 16000058
             }
         },
         {
@@ -1091,5 +1091,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-13T05:52:28"
+    "collected_at": "2026-12-13T06:19:51"
 }
