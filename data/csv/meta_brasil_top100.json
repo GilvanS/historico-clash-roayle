@@ -511,7 +511,7 @@
             "tag": "#YYRPRU82V",
             "name": "ViniViniツ",
             "expLevel": 86,
-            "eloRating": 1909,
+            "eloRating": 1906,
             "rank": 47,
             "clan": {
                 "tag": "#QVG88PUQ",
@@ -520,23 +520,11 @@
             }
         },
         {
-            "tag": "#VVRYR0JVC",
-            "name": "empty mind",
-            "expLevel": 32,
-            "eloRating": 1903,
-            "rank": 48,
-            "clan": {
-                "tag": "#G09JGV8L",
-                "name": "fskエージェント",
-                "badgeId": 16000126
-            }
-        },
-        {
             "tag": "#CVYURU0CP",
             "name": "megan fox ✨️",
             "expLevel": 75,
             "eloRating": 1903,
-            "rank": 49,
+            "rank": 48,
             "clan": {
                 "tag": "#GCV0CY9R",
                 "name": "replay",
@@ -548,7 +536,7 @@
             "name": "アラン",
             "expLevel": 65,
             "eloRating": 1902,
-            "rank": 50,
+            "rank": 49,
             "clan": {
                 "tag": "#RPVPURRJ",
                 "name": "QuantuM FluX",
@@ -560,14 +548,14 @@
             "name": "にゃんにゃんまる✨Criko",
             "expLevel": 76,
             "eloRating": 1901,
-            "rank": 51
+            "rank": 50
         },
         {
             "tag": "#8UV9PJGUJ",
             "name": "☠️Ceifador☠️",
             "expLevel": 70,
             "eloRating": 1895,
-            "rank": 52,
+            "rank": 51,
             "clan": {
                 "tag": "#LGY9Q0GR",
                 "name": "ANIMES MEGA",
@@ -575,23 +563,11 @@
             }
         },
         {
-            "tag": "#P89J98LLU",
-            "name": "TA ME TIRANDO?",
-            "expLevel": 61,
-            "eloRating": 1890,
-            "rank": 53,
-            "clan": {
-                "tag": "#RVCPCCPQ",
-                "name": "Card Fury",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#YJPPGL00",
             "name": "Wallace",
             "expLevel": 90,
             "eloRating": 1881,
-            "rank": 54,
+            "rank": 52,
             "clan": {
                 "tag": "#R00C80JR",
                 "name": "The Darkness",
@@ -603,7 +579,7 @@
             "name": "Brunø Ferreir4",
             "expLevel": 89,
             "eloRating": 1880,
-            "rank": 55,
+            "rank": 53,
             "clan": {
                 "tag": "#2CRP0URJ",
                 "name": "OsDeSorte",
@@ -611,25 +587,37 @@
             }
         },
         {
+            "tag": "#VVRYR0JVC",
+            "name": "empty mind",
+            "expLevel": 32,
+            "eloRating": 1875,
+            "rank": 54,
+            "clan": {
+                "tag": "#G09JGV8L",
+                "name": "fskエージェント",
+                "badgeId": 16000126
+            }
+        },
+        {
             "tag": "#VYPY9VQL9",
             "name": "✟ EGO GHOST ᶜʳ⁷",
             "expLevel": 65,
             "eloRating": 1875,
-            "rank": 56
+            "rank": 55
         },
         {
             "tag": "#VGP28U2CY",
             "name": "fox void",
             "expLevel": 35,
             "eloRating": 1872,
-            "rank": 57
+            "rank": 56
         },
         {
             "tag": "#2Y2YYJ2VP",
             "name": "⚡️⚡️CAL LEO⚡️⚡️",
             "expLevel": 83,
             "eloRating": 1872,
-            "rank": 58,
+            "rank": 57,
             "clan": {
                 "tag": "#QYRJU09R",
                 "name": "Nova aliança 7",
@@ -641,7 +629,7 @@
             "name": "YT: NANDO CLASH",
             "expLevel": 90,
             "eloRating": 1869,
-            "rank": 59,
+            "rank": 58,
             "clan": {
                 "tag": "#QCGJ0VYU",
                 "name": "Cross Guild",
@@ -653,11 +641,23 @@
             "name": "⚡️GuGa⚡️",
             "expLevel": 60,
             "eloRating": 1867,
-            "rank": 60,
+            "rank": 59,
             "clan": {
                 "tag": "#2CRP0URJ",
                 "name": "OsDeSorte",
                 "badgeId": 16000170
+            }
+        },
+        {
+            "tag": "#P89J98LLU",
+            "name": "TA ME TIRANDO?",
+            "expLevel": 61,
+            "eloRating": 1861,
+            "rank": 60,
+            "clan": {
+                "tag": "#RVCPCCPQ",
+                "name": "Card Fury",
+                "badgeId": 16000058
             }
         },
         {
@@ -1102,7 +1102,7 @@
             "tag": "#YP9Y0LGJC",
             "name": "Alejandro™️",
             "expLevel": 70,
-            "eloRating": 1804,
+            "eloRating": 1801,
             "rank": 100,
             "clan": {
                 "tag": "#8RU0G892",
@@ -1116,5 +1116,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-14T05:09:44"
+    "collected_at": "2026-12-14T05:35:05"
 }
