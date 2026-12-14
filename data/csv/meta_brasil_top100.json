@@ -465,23 +465,11 @@
             "rank": 42
         },
         {
-            "tag": "#P89J98LLU",
-            "name": "TA ME TIRANDO?",
-            "expLevel": 61,
-            "eloRating": 1919,
-            "rank": 43,
-            "clan": {
-                "tag": "#RVCPCCPQ",
-                "name": "Card Fury",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#9U02VG0U2",
             "name": "shadow is back",
             "expLevel": 65,
             "eloRating": 1918,
-            "rank": 44,
+            "rank": 43,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -493,7 +481,7 @@
             "name": "Н1ки❤️Golem✨️",
             "expLevel": 68,
             "eloRating": 1914,
-            "rank": 45,
+            "rank": 44,
             "clan": {
                 "tag": "#QVV8YYLG",
                 "name": "TowerHeros",
@@ -505,14 +493,14 @@
             "name": "Sub ™",
             "expLevel": 78,
             "eloRating": 1914,
-            "rank": 46
+            "rank": 45
         },
         {
             "tag": "#Q9JJ0L00J",
             "name": "enzo",
             "expLevel": 80,
             "eloRating": 1910,
-            "rank": 47,
+            "rank": 46,
             "clan": {
                 "tag": "#GJ0LYGQQ",
                 "name": "Maculados BR",
@@ -524,11 +512,23 @@
             "name": "ViniViniツ",
             "expLevel": 86,
             "eloRating": 1909,
-            "rank": 48,
+            "rank": 47,
             "clan": {
                 "tag": "#QVG88PUQ",
                 "name": "...",
                 "badgeId": 16000058
+            }
+        },
+        {
+            "tag": "#VVRYR0JVC",
+            "name": "empty mind",
+            "expLevel": 32,
+            "eloRating": 1903,
+            "rank": 48,
+            "clan": {
+                "tag": "#G09JGV8L",
+                "name": "fskエージェント",
+                "badgeId": 16000126
             }
         },
         {
@@ -575,15 +575,15 @@
             }
         },
         {
-            "tag": "#VVRYR0JVC",
-            "name": "empty mind",
-            "expLevel": 32,
-            "eloRating": 1881,
+            "tag": "#P89J98LLU",
+            "name": "TA ME TIRANDO?",
+            "expLevel": 61,
+            "eloRating": 1890,
             "rank": 53,
             "clan": {
-                "tag": "#G09JGV8L",
-                "name": "fskエージェント",
-                "badgeId": 16000126
+                "tag": "#RVCPCCPQ",
+                "name": "Card Fury",
+                "badgeId": 16000058
             }
         },
         {
@@ -1102,7 +1102,7 @@
             "tag": "#YP9Y0LGJC",
             "name": "Alejandro™️",
             "expLevel": 70,
-            "eloRating": 1803,
+            "eloRating": 1804,
             "rank": 100,
             "clan": {
                 "tag": "#8RU0G892",
@@ -1116,5 +1116,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-14T04:14:51"
+    "collected_at": "2026-12-14T05:09:44"
 }
