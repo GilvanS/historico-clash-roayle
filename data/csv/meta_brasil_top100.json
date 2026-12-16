@@ -68,18 +68,11 @@
             }
         },
         {
-            "tag": "#V8U0V92QY",
-            "name": "PinkPantheress",
-            "expLevel": 67,
-            "eloRating": 2279,
-            "rank": 7
-        },
-        {
             "tag": "#UCY89Y9RR",
             "name": "GT Light✨安之神",
             "expLevel": 76,
             "eloRating": 2248,
-            "rank": 8,
+            "rank": 7,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -91,7 +84,7 @@
             "name": "LeohVFX",
             "expLevel": 78,
             "eloRating": 2237,
-            "rank": 9,
+            "rank": 8,
             "clan": {
                 "tag": "#Q89LPP9V",
                 "name": "Clash UAI Clash",
@@ -103,13 +96,20 @@
             "name": "CAL Sub ™️✨Kun",
             "expLevel": 90,
             "eloRating": 2226,
-            "rank": 10
+            "rank": 9
         },
         {
             "tag": "#90YJ0P0PR",
             "name": "ANYMA X MRAK",
             "expLevel": 72,
             "eloRating": 2220,
+            "rank": 10
+        },
+        {
+            "tag": "#V8U0V92QY",
+            "name": "PinkPantheress",
+            "expLevel": 67,
+            "eloRating": 2218,
             "rank": 11
         },
         {
@@ -531,9 +531,9 @@
             "eloRating": 2019,
             "rank": 48,
             "clan": {
-                "tag": "#R00C80JR",
-                "name": "The Darkness",
-                "badgeId": 16000032
+                "tag": "#R8VURPGP",
+                "name": "Mortar✨",
+                "badgeId": 16000168
             }
         },
         {
@@ -1095,23 +1095,11 @@
             }
         },
         {
-            "tag": "#VJQGU0QLL",
-            "name": "yago2.6☯️",
-            "expLevel": 70,
-            "eloRating": 1870,
-            "rank": 98,
-            "clan": {
-                "tag": "#J9RGVL2U",
-                "name": "Sandstorm BR",
-                "badgeId": 16000097
-            }
-        },
-        {
             "tag": "#8RUC8U0YQ",
             "name": "Joao❤️Bia",
             "expLevel": 82,
             "eloRating": 1868,
-            "rank": 99,
+            "rank": 98,
             "clan": {
                 "tag": "#GUY8Q80G",
                 "name": "MamelodiSundown",
@@ -1123,11 +1111,23 @@
             "name": "JooRibeir0",
             "expLevel": 76,
             "eloRating": 1867,
-            "rank": 100,
+            "rank": 99,
             "clan": {
                 "tag": "#GLQ28JLC",
                 "name": "STORM⚡️PT",
                 "badgeId": 16000008
+            }
+        },
+        {
+            "tag": "#GUQVL0C9P",
+            "name": "Dark Bertolucci",
+            "expLevel": 80,
+            "eloRating": 1864,
+            "rank": 100,
+            "clan": {
+                "tag": "#PPP9U9G0",
+                "name": "Dark Dragon",
+                "badgeId": 16000058
             }
         }
     ],
@@ -1136,5 +1136,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-16T06:22:30"
+    "collected_at": "2026-12-16T06:40:52"
 }
