@@ -609,11 +609,18 @@
             }
         },
         {
+            "tag": "#P8GC2YUCL",
+            "name": "CalvinKlaus",
+            "expLevel": 77,
+            "eloRating": 2048,
+            "rank": 55
+        },
+        {
             "tag": "#VRP0PCGYY",
             "name": "Hichigo",
             "expLevel": 40,
             "eloRating": 2045,
-            "rank": 55,
+            "rank": 56,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -625,19 +632,12 @@
             "name": "Alejandro™️",
             "expLevel": 70,
             "eloRating": 2040,
-            "rank": 56,
+            "rank": 57,
             "clan": {
                 "tag": "#8RU0G892",
                 "name": "Brasil eSports",
                 "badgeId": 16000024
             }
-        },
-        {
-            "tag": "#P8GC2YUCL",
-            "name": "CalvinKlaus",
-            "expLevel": 77,
-            "eloRating": 2037,
-            "rank": 57
         },
         {
             "tag": "#Y9RG9LU0",
@@ -734,7 +734,7 @@
             "tag": "#8JJU22YQQ",
             "name": "《BNZ》JIREN",
             "expLevel": 90,
-            "eloRating": 2012,
+            "eloRating": 2011,
             "rank": 66,
             "clan": {
                 "tag": "#YQJRU8Y9",
@@ -1028,11 +1028,23 @@
             }
         },
         {
+            "tag": "#JUVCU999",
+            "name": "Luan",
+            "expLevel": 84,
+            "eloRating": 1950,
+            "rank": 92,
+            "clan": {
+                "tag": "#9YJGVCPQ",
+                "name": "LimiT eSports",
+                "badgeId": 16000142
+            }
+        },
+        {
             "tag": "#UQLJQ0V",
             "name": "Kayque.C",
             "expLevel": 75,
             "eloRating": 1950,
-            "rank": 92,
+            "rank": 93,
             "clan": {
                 "tag": "#R82RC200",
                 "name": "Leões do Brasil",
@@ -1044,7 +1056,7 @@
             "name": "kaikyoo7",
             "expLevel": 75,
             "eloRating": 1949,
-            "rank": 93,
+            "rank": 94,
             "clan": {
                 "tag": "#GGJ98L0G",
                 "name": "império royale",
@@ -1056,7 +1068,7 @@
             "name": "Armando BR™",
             "expLevel": 81,
             "eloRating": 1948,
-            "rank": 94,
+            "rank": 95,
             "clan": {
                 "tag": "#Y8U9VLJJ",
                 "name": "BRASIL IMPÉRIO",
@@ -1068,7 +1080,7 @@
             "name": "Carllos CR",
             "expLevel": 58,
             "eloRating": 1947,
-            "rank": 95,
+            "rank": 96,
             "clan": {
                 "tag": "#GY0L2J",
                 "name": "IMORTAIS BR⚠️™༒",
@@ -1080,7 +1092,7 @@
             "name": "ClashANDOO",
             "expLevel": 43,
             "eloRating": 1942,
-            "rank": 96,
+            "rank": 97,
             "clan": {
                 "tag": "#GC2G09JC",
                 "name": "Ttk:@keviin__cr",
@@ -1092,7 +1104,7 @@
             "name": "André",
             "expLevel": 69,
             "eloRating": 1939,
-            "rank": 97,
+            "rank": 98,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -1104,30 +1116,18 @@
             "name": "Barroso teté",
             "expLevel": 71,
             "eloRating": 1934,
-            "rank": 98
+            "rank": 99
         },
         {
             "tag": "#29VYCPLVL",
             "name": "『KgS』Brand™️亗",
             "expLevel": 77,
             "eloRating": 1932,
-            "rank": 99,
+            "rank": 100,
             "clan": {
                 "tag": "#8YLG8J0G",
                 "name": "#OS MANIACOS",
                 "badgeId": 16000058
-            }
-        },
-        {
-            "tag": "#L99PU999R",
-            "name": "meu nome é bond",
-            "expLevel": 74,
-            "eloRating": 1931,
-            "rank": 100,
-            "clan": {
-                "tag": "#GV2CV8RY",
-                "name": "Lágrimas de Fé",
-                "badgeId": 16000050
             }
         }
     ],
@@ -1136,5 +1136,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-17T05:05:25"
+    "collected_at": "2026-12-17T05:50:11"
 }
