@@ -37,23 +37,11 @@
             }
         },
         {
-            "tag": "#9G28ULYR",
-            "name": "Lucas✨杰克",
-            "expLevel": 90,
-            "eloRating": 2711,
-            "rank": 4,
-            "clan": {
-                "tag": "#GJR89PYJ",
-                "name": "Dark L",
-                "badgeId": 16000106
-            }
-        },
-        {
             "tag": "#LV2JULGQ8",
             "name": "Sub ™",
             "expLevel": 78,
             "eloRating": 2700,
-            "rank": 5,
+            "rank": 4,
             "clan": {
                 "tag": "#GU0JYQRL",
                 "name": "Kn",
@@ -65,7 +53,7 @@
             "name": "shadowking",
             "expLevel": 86,
             "eloRating": 2688,
-            "rank": 6,
+            "rank": 5,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -77,11 +65,23 @@
             "name": "GT Light✨安之神",
             "expLevel": 76,
             "eloRating": 2684,
-            "rank": 7,
+            "rank": 6,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
                 "badgeId": 16000034
+            }
+        },
+        {
+            "tag": "#9G28ULYR",
+            "name": "Lucas✨杰克",
+            "expLevel": 90,
+            "eloRating": 2681,
+            "rank": 7,
+            "clan": {
+                "tag": "#GJR89PYJ",
+                "name": "Dark L",
+                "badgeId": 16000106
             }
         },
         {
@@ -140,30 +140,18 @@
             }
         },
         {
-            "tag": "#2CJJ2LY9Y",
-            "name": "LEO_-KIRA",
-            "expLevel": 73,
-            "eloRating": 2607,
-            "rank": 13,
-            "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
-                "badgeId": 16000034
-            }
-        },
-        {
             "tag": "#290VGG28",
             "name": "YT PedroTm CR",
             "expLevel": 84,
             "eloRating": 2592,
-            "rank": 14
+            "rank": 13
         },
         {
             "tag": "#U890Q9UQ",
             "name": "CAL Sub ™️✨Kun",
             "expLevel": 90,
             "eloRating": 2583,
-            "rank": 15,
+            "rank": 14,
             "clan": {
                 "tag": "#GJR89PYJ",
                 "name": "Dark L",
@@ -175,7 +163,7 @@
             "name": "LORDFIRE❤️Duda",
             "expLevel": 64,
             "eloRating": 2577,
-            "rank": 16,
+            "rank": 15,
             "clan": {
                 "tag": "#RQ2VUC8V",
                 "name": "YT/TTK LORDFIRE",
@@ -187,7 +175,7 @@
             "name": "Luiz✨️おい",
             "expLevel": 75,
             "eloRating": 2563,
-            "rank": 17,
+            "rank": 16,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -199,7 +187,7 @@
             "name": "✟ EGO GHOST ᶜʳ⁷",
             "expLevel": 65,
             "eloRating": 2560,
-            "rank": 18,
+            "rank": 17,
             "clan": {
                 "tag": "#QCGJ0VYU",
                 "name": "Cross Guild",
@@ -211,7 +199,7 @@
             "name": "TEF丨Sub ™✨Kun",
             "expLevel": 86,
             "eloRating": 2545,
-            "rank": 19,
+            "rank": 18,
             "clan": {
                 "tag": "#GU0JYQRL",
                 "name": "Kn",
@@ -223,7 +211,7 @@
             "name": "Wallace",
             "expLevel": 90,
             "eloRating": 2536,
-            "rank": 20,
+            "rank": 19,
             "clan": {
                 "tag": "#R00C80JR",
                 "name": "The Darkness",
@@ -235,14 +223,14 @@
             "name": "Alemão",
             "expLevel": 88,
             "eloRating": 2526,
-            "rank": 21
+            "rank": 20
         },
         {
             "tag": "#J9V0CP2L",
             "name": "TTK:vitin_loon",
             "expLevel": 73,
             "eloRating": 2523,
-            "rank": 22,
+            "rank": 21,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -254,7 +242,7 @@
             "name": "Emma❤️Palestine",
             "expLevel": 75,
             "eloRating": 2522,
-            "rank": 23,
+            "rank": 22,
             "clan": {
                 "tag": "#YJLYVJGU",
                 "name": "BRASIL",
@@ -266,11 +254,23 @@
             "name": "RyanCamilo:)",
             "expLevel": 67,
             "eloRating": 2521,
-            "rank": 24,
+            "rank": 23,
             "clan": {
                 "tag": "#9QV0LU2Y",
                 "name": "EquipeBr",
                 "badgeId": 16000058
+            }
+        },
+        {
+            "tag": "#2CJJ2LY9Y",
+            "name": "LEO_-KIRA",
+            "expLevel": 73,
+            "eloRating": 2515,
+            "rank": 24,
+            "clan": {
+                "tag": "#G89QUY2P",
+                "name": "GUERREIROS PT",
+                "badgeId": 16000034
             }
         },
         {
@@ -293,11 +293,23 @@
             "rank": 26
         },
         {
+            "tag": "#J0JQURGQ",
+            "name": "TTK LORDFIRE",
+            "expLevel": 78,
+            "eloRating": 2462,
+            "rank": 27,
+            "clan": {
+                "tag": "#J9RGVL2U",
+                "name": "Sandstorm BR",
+                "badgeId": 16000034
+            }
+        },
+        {
             "tag": "#LL8QCL",
             "name": "Igornxz™",
             "expLevel": 80,
             "eloRating": 2434,
-            "rank": 27,
+            "rank": 28,
             "clan": {
                 "tag": "#GY9V9G8L",
                 "name": "NOTORIOUS OLD’S",
@@ -309,7 +321,7 @@
             "name": "dzinnz",
             "expLevel": 83,
             "eloRating": 2430,
-            "rank": 28,
+            "rank": 29,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -321,7 +333,7 @@
             "name": "Droga, éoSantos",
             "expLevel": 72,
             "eloRating": 2421,
-            "rank": 29,
+            "rank": 30,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -333,7 +345,7 @@
             "name": "Nando xs",
             "expLevel": 78,
             "eloRating": 2421,
-            "rank": 30,
+            "rank": 31,
             "clan": {
                 "tag": "#GCQL8JVG",
                 "name": "⚔️ Legião Fênix",
@@ -345,7 +357,7 @@
             "name": "Clasher",
             "expLevel": 1,
             "eloRating": 2416,
-            "rank": 31,
+            "rank": 32,
             "clan": {
                 "tag": "#RC8UG0U8",
                 "name": "Clã #RC8UG0U8",
@@ -353,11 +365,23 @@
             }
         },
         {
+            "tag": "#8CQVYY9PG",
+            "name": "YT ⚡SamHeяø⚡",
+            "expLevel": 81,
+            "eloRating": 2415,
+            "rank": 33,
+            "clan": {
+                "tag": "#J9JL2VCY",
+                "name": "Biga",
+                "badgeId": 16000108
+            }
+        },
+        {
             "tag": "#V08YR9UY8",
             "name": "dzinnz✨忍耐",
             "expLevel": 76,
             "eloRating": 2415,
-            "rank": 32,
+            "rank": 34,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -369,7 +393,7 @@
             "name": "dzinnz♥️イエス・キリス",
             "expLevel": 78,
             "eloRating": 2415,
-            "rank": 33,
+            "rank": 35,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -381,7 +405,7 @@
             "name": "Luizito",
             "expLevel": 1,
             "eloRating": 2415,
-            "rank": 34,
+            "rank": 36,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -389,23 +413,11 @@
             }
         },
         {
-            "tag": "#2JG2Y899G",
-            "name": "™️⚡️ILM©️®️NK♑️",
-            "expLevel": 87,
-            "eloRating": 2412,
-            "rank": 35,
-            "clan": {
-                "tag": "#CUPQC88",
-                "name": "ILLUMINATI",
-                "badgeId": 16000008
-            }
-        },
-        {
             "tag": "#UCJPCJ88Y",
             "name": "アラン",
             "expLevel": 65,
             "eloRating": 2395,
-            "rank": 36,
+            "rank": 37,
             "clan": {
                 "tag": "#JL888YJ2",
                 "name": "Shockcrown",
@@ -417,7 +429,7 @@
             "name": "JUNINHO™ BR",
             "expLevel": 70,
             "eloRating": 2390,
-            "rank": 37,
+            "rank": 38,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -429,7 +441,7 @@
             "name": "Prince™",
             "expLevel": 80,
             "eloRating": 2389,
-            "rank": 38,
+            "rank": 39,
             "clan": {
                 "tag": "#QYLCJ09J",
                 "name": "Space E-Sports",
@@ -441,49 +453,32 @@
             "name": "⚡️能告诉⚡️",
             "expLevel": 79,
             "eloRating": 2386,
-            "rank": 39
+            "rank": 40
         },
         {
-            "tag": "#UR90J2YUU",
-            "name": "老板 Ι GT’宙斯",
-            "expLevel": 74,
+            "tag": "#2JG2Y899G",
+            "name": "™️⚡️ILM©️®️NK♑️",
+            "expLevel": 87,
             "eloRating": 2384,
-            "rank": 40,
-            "clan": {
-                "tag": "#QUQGJCY8",
-                "name": "Titãs da Arena",
-                "badgeId": 16000034
-            }
-        },
-        {
-            "tag": "#J0JQURGQ",
-            "name": "TTK LORDFIRE",
-            "expLevel": 78,
-            "eloRating": 2373,
             "rank": 41,
             "clan": {
-                "tag": "#J9RGVL2U",
-                "name": "Sandstorm BR",
-                "badgeId": 16000034
+                "tag": "#CUPQC88",
+                "name": "ILLUMINATI",
+                "badgeId": 16000008
             }
         },
         {
-            "tag": "#V8Q2R8UYR",
-            "name": "Code: Bielvinis",
-            "expLevel": 77,
-            "eloRating": 2370,
-            "rank": 42,
-            "clan": {
-                "tag": "#RRLGUP0L",
-                "name": "Brasil Busters",
-                "badgeId": 16000034
-            }
+            "tag": "#U2GLL2G8R",
+            "name": "CAL BEYOR",
+            "expLevel": 76,
+            "eloRating": 2380,
+            "rank": 42
         },
         {
             "tag": "#Q9JJ0L00J",
             "name": "enzo",
             "expLevel": 80,
-            "eloRating": 2363,
+            "eloRating": 2370,
             "rank": 43,
             "clan": {
                 "tag": "#GJ0LYGQQ",
@@ -492,27 +487,39 @@
             }
         },
         {
-            "tag": "#8CQVYY9PG",
-            "name": "YT ⚡SamHeяø⚡",
-            "expLevel": 81,
-            "eloRating": 2360,
+            "tag": "#V8Q2R8UYR",
+            "name": "Code: Bielvinis",
+            "expLevel": 77,
+            "eloRating": 2370,
             "rank": 44,
             "clan": {
-                "tag": "#J9JL2VCY",
-                "name": "Biga",
-                "badgeId": 16000108
+                "tag": "#RRLGUP0L",
+                "name": "Brasil Busters",
+                "badgeId": 16000034
             }
         },
         {
-            "tag": "#ULLRVPCJV",
-            "name": "Thorfinn✨大な",
-            "expLevel": 72,
-            "eloRating": 2358,
+            "tag": "#8RLL0GQVJ",
+            "name": "KeviN✨火槍手",
+            "expLevel": 83,
+            "eloRating": 2362,
             "rank": 45,
             "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
+                "tag": "#J9RGVL2U",
+                "name": "Sandstorm BR",
                 "badgeId": 16000034
+            }
+        },
+        {
+            "tag": "#UP9LRULQP",
+            "name": "Igor",
+            "expLevel": 45,
+            "eloRating": 2362,
+            "rank": 46,
+            "clan": {
+                "tag": "#J9RGU2U9",
+                "name": "Furia Guarani",
+                "badgeId": 16000009
             }
         },
         {
@@ -520,7 +527,7 @@
             "name": "empty mind",
             "expLevel": 32,
             "eloRating": 2358,
-            "rank": 46,
+            "rank": 47,
             "clan": {
                 "tag": "#G09JGV8L",
                 "name": "fskエージェント",
@@ -532,7 +539,7 @@
             "name": "Surg TS",
             "expLevel": 84,
             "eloRating": 2356,
-            "rank": 47,
+            "rank": 48,
             "clan": {
                 "tag": "#JLQ2GL8R",
                 "name": "replay",
@@ -544,19 +551,12 @@
             "name": "《 K.LDS 》",
             "expLevel": 78,
             "eloRating": 2356,
-            "rank": 48,
+            "rank": 49,
             "clan": {
                 "tag": "#GQ9Q89JG",
                 "name": "Nova BR™",
                 "badgeId": 16000058
             }
-        },
-        {
-            "tag": "#U2GLL2G8R",
-            "name": "CAL BEYOR",
-            "expLevel": 76,
-            "eloRating": 2351,
-            "rank": 49
         },
         {
             "tag": "#UPLU8JGJU",
@@ -571,11 +571,23 @@
             }
         },
         {
+            "tag": "#208C8LPYJC",
+            "name": "Tauz",
+            "expLevel": 83,
+            "eloRating": 2341,
+            "rank": 51,
+            "clan": {
+                "tag": "#YQJRU8Y9",
+                "name": "FOX",
+                "badgeId": 16000044
+            }
+        },
+        {
             "tag": "#2C80UUQYY",
             "name": "Jack",
             "expLevel": 82,
             "eloRating": 2337,
-            "rank": 51,
+            "rank": 52,
             "clan": {
                 "tag": "#YYQVRY8C",
                 "name": "Clã BR",
@@ -583,15 +595,15 @@
             }
         },
         {
-            "tag": "#UP9LRULQP",
-            "name": "Igor",
-            "expLevel": 45,
-            "eloRating": 2333,
-            "rank": 52,
+            "tag": "#ULLRVPCJV",
+            "name": "Thorfinn✨大な",
+            "expLevel": 72,
+            "eloRating": 2334,
+            "rank": 53,
             "clan": {
-                "tag": "#J9RGU2U9",
-                "name": "Furia Guarani",
-                "badgeId": 16000009
+                "tag": "#G89QUY2P",
+                "name": "GUERREIROS PT",
+                "badgeId": 16000034
             }
         },
         {
@@ -599,14 +611,14 @@
             "name": "dvzin.vpx7",
             "expLevel": 72,
             "eloRating": 2331,
-            "rank": 53
+            "rank": 54
         },
         {
             "tag": "#JUVCU999",
             "name": "Luan",
             "expLevel": 84,
             "eloRating": 2327,
-            "rank": 54,
+            "rank": 55,
             "clan": {
                 "tag": "#9YJGVCPQ",
                 "name": "LimiT eSports",
@@ -614,11 +626,18 @@
             }
         },
         {
+            "tag": "#PU8YRU",
+            "name": "Renan Cava",
+            "expLevel": 84,
+            "eloRating": 2326,
+            "rank": 56
+        },
+        {
             "tag": "#V8GY0LGLC",
             "name": "Nando❤️Valkyrie",
             "expLevel": 39,
             "eloRating": 2325,
-            "rank": 55,
+            "rank": 57,
             "clan": {
                 "tag": "#R08LJU8G",
                 "name": "The Kids",
@@ -630,7 +649,7 @@
             "name": "YT: NANDO CLASH",
             "expLevel": 90,
             "eloRating": 2325,
-            "rank": 56,
+            "rank": 58,
             "clan": {
                 "tag": "#QCGJ0VYU",
                 "name": "Cross Guild",
@@ -642,7 +661,7 @@
             "name": "YT: Rafinha CR",
             "expLevel": 81,
             "eloRating": 2322,
-            "rank": 57,
+            "rank": 59,
             "clan": {
                 "tag": "#QCGJ0VYU",
                 "name": "Cross Guild",
@@ -654,14 +673,19 @@
             "name": "King Ryan • ✨杰克",
             "expLevel": 68,
             "eloRating": 2306,
-            "rank": 58
+            "rank": 60,
+            "clan": {
+                "tag": "#R82RC200",
+                "name": "Leões do Brasil",
+                "badgeId": 16000034
+            }
         },
         {
             "tag": "#8UV9PJGUJ",
             "name": "☠️Ceifador☠️",
             "expLevel": 70,
             "eloRating": 2304,
-            "rank": 59,
+            "rank": 61,
             "clan": {
                 "tag": "#LGY9Q0GR",
                 "name": "ANIMES MEGA",
@@ -673,14 +697,26 @@
             "name": "ENTNAOF0DENEGO",
             "expLevel": 50,
             "eloRating": 2304,
-            "rank": 60
+            "rank": 62
+        },
+        {
+            "tag": "#PVRL0CYP",
+            "name": "GONWgN",
+            "expLevel": 66,
+            "eloRating": 2303,
+            "rank": 63,
+            "clan": {
+                "tag": "#RYUJ9JGJ",
+                "name": "!Gon",
+                "badgeId": 16000020
+            }
         },
         {
             "tag": "#U2URPGUU",
             "name": "《BNZ》Lucas",
             "expLevel": 85,
             "eloRating": 2303,
-            "rank": 61,
+            "rank": 64,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -692,7 +728,7 @@
             "name": "ViniVegeta",
             "expLevel": 74,
             "eloRating": 2300,
-            "rank": 62,
+            "rank": 65,
             "clan": {
                 "tag": "#9J9RQJR",
                 "name": "DRAGONS",
@@ -704,7 +740,7 @@
             "name": "chefzX 他はか",
             "expLevel": 71,
             "eloRating": 2300,
-            "rank": 63,
+            "rank": 66,
             "clan": {
                 "tag": "#LYULCR2R",
                 "name": "TENJIKU",
@@ -712,11 +748,23 @@
             }
         },
         {
+            "tag": "#UR90J2YUU",
+            "name": "老板 Ι GT’宙斯",
+            "expLevel": 74,
+            "eloRating": 2295,
+            "rank": 67,
+            "clan": {
+                "tag": "#QUQGJCY8",
+                "name": "Titãs da Arena",
+                "badgeId": 16000034
+            }
+        },
+        {
             "tag": "#JPQC2C88Y",
             "name": "平和",
             "expLevel": 56,
             "eloRating": 2286,
-            "rank": 64,
+            "rank": 68,
             "clan": {
                 "tag": "#RRLGUP0L",
                 "name": "Brasil Busters",
@@ -724,23 +772,11 @@
             }
         },
         {
-            "tag": "#208C8LPYJC",
-            "name": "Tauz",
-            "expLevel": 83,
-            "eloRating": 2281,
-            "rank": 65,
-            "clan": {
-                "tag": "#YQJRU8Y9",
-                "name": "FOX",
-                "badgeId": 16000044
-            }
-        },
-        {
             "tag": "#20JCRPCJVQ",
             "name": "yesORno",
             "expLevel": 62,
             "eloRating": 2275,
-            "rank": 66,
+            "rank": 69,
             "clan": {
                 "tag": "#QVRJRYGP",
                 "name": "Black Fate™️",
@@ -748,18 +784,18 @@
             }
         },
         {
-            "tag": "#PU8YRU",
-            "name": "Renan Cava",
-            "expLevel": 84,
-            "eloRating": 2269,
-            "rank": 67
+            "tag": "#J8Y9RQV",
+            "name": "StangSand",
+            "expLevel": 68,
+            "eloRating": 2272,
+            "rank": 70
         },
         {
             "tag": "#C2UVLQ28J",
             "name": "ペドロ™️",
             "expLevel": 76,
             "eloRating": 2269,
-            "rank": 68,
+            "rank": 71,
             "clan": {
                 "tag": "#R8RRUJQY",
                 "name": "PedroTm CR",
@@ -771,7 +807,7 @@
             "name": "Lucas.xit✨之安神",
             "expLevel": 80,
             "eloRating": 2260,
-            "rank": 69,
+            "rank": 72,
             "clan": {
                 "tag": "#GGJ98L0G",
                 "name": "império royale",
@@ -779,11 +815,18 @@
             }
         },
         {
+            "tag": "#8PG8GVRRU",
+            "name": "《BNZ》Rodrigo™",
+            "expLevel": 81,
+            "eloRating": 2253,
+            "rank": 73
+        },
+        {
             "tag": "#GCLQQUJPG",
             "name": "suya",
             "expLevel": 40,
             "eloRating": 2253,
-            "rank": 70,
+            "rank": 74,
             "clan": {
                 "tag": "#G09JGV8L",
                 "name": "fskエージェント",
@@ -795,7 +838,7 @@
             "name": "Japanenoki Goat",
             "expLevel": 28,
             "eloRating": 2251,
-            "rank": 71,
+            "rank": 75,
             "clan": {
                 "tag": "#YR8YRJ9P",
                 "name": "Japa_eSport",
@@ -803,15 +846,15 @@
             }
         },
         {
-            "tag": "#8RLL0GQVJ",
-            "name": "KeviN✨火槍手",
-            "expLevel": 83,
+            "tag": "#RL2LYG9G",
+            "name": "C.A RYAN",
+            "expLevel": 80,
             "eloRating": 2242,
-            "rank": 72,
+            "rank": 76,
             "clan": {
-                "tag": "#J9RGVL2U",
-                "name": "Sandstorm BR",
-                "badgeId": 16000034
+                "tag": "#LLCQ0RJ2",
+                "name": "Clã do Ancião 2",
+                "badgeId": 16000058
             }
         },
         {
@@ -819,7 +862,7 @@
             "name": "JOELROCK17@",
             "expLevel": 66,
             "eloRating": 2242,
-            "rank": 73,
+            "rank": 77,
             "clan": {
                 "tag": "#LQ2C9J0J",
                 "name": "High Society ☀️",
@@ -827,11 +870,23 @@
             }
         },
         {
+            "tag": "#PVV22CYU",
+            "name": "ALEX!✨️",
+            "expLevel": 81,
+            "eloRating": 2240,
+            "rank": 78,
+            "clan": {
+                "tag": "#G89QUY2P",
+                "name": "GUERREIROS PT",
+                "badgeId": 16000034
+            }
+        },
+        {
             "tag": "#UR800PJCU",
             "name": "⚡️GuGa⚡️",
             "expLevel": 60,
             "eloRating": 2239,
-            "rank": 74,
+            "rank": 79,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -843,7 +898,7 @@
             "name": "Vitoria Grazy",
             "expLevel": 56,
             "eloRating": 2239,
-            "rank": 75,
+            "rank": 80,
             "clan": {
                 "tag": "#J9U0G08V",
                 "name": "❤️ RG ❤️",
@@ -851,25 +906,18 @@
             }
         },
         {
-            "tag": "#8PG8GVRRU",
-            "name": "《BNZ》Rodrigo™",
-            "expLevel": 81,
-            "eloRating": 2225,
-            "rank": 76
-        },
-        {
             "tag": "#UP2C92YGP",
             "name": "JEAN❤️OLISE",
             "expLevel": 68,
             "eloRating": 2223,
-            "rank": 77
+            "rank": 81
         },
         {
             "tag": "#8GUVG8222",
             "name": "Armando BR™",
             "expLevel": 81,
             "eloRating": 2217,
-            "rank": 78,
+            "rank": 82,
             "clan": {
                 "tag": "#Y8U9VLJJ",
                 "name": "BRASIL IMPÉRIO",
@@ -877,23 +925,18 @@
             }
         },
         {
-            "tag": "#J2R0Q8PLG",
-            "name": "Mohamed Night",
-            "expLevel": 56,
-            "eloRating": 2215,
-            "rank": 79,
-            "clan": {
-                "tag": "#RURLU8YG",
-                "name": "ROYALE CHIAPAS",
-                "badgeId": 16000028
-            }
+            "tag": "#J9LP20998",
+            "name": "Mateus劲头",
+            "expLevel": 69,
+            "eloRating": 2216,
+            "rank": 83
         },
         {
             "tag": "#2J82UP8JY",
             "name": "XF Miguel Jr 信仰",
             "expLevel": 59,
             "eloRating": 2214,
-            "rank": 80,
+            "rank": 84,
             "clan": {
                 "tag": "#GQUJR9GC",
                 "name": "CKY - UK",
@@ -901,18 +944,23 @@
             }
         },
         {
-            "tag": "#J8Y9RQV",
-            "name": "StangSand",
-            "expLevel": 68,
+            "tag": "#8Q8JJYRL0",
+            "name": "Legendary",
+            "expLevel": 74,
             "eloRating": 2213,
-            "rank": 81
+            "rank": 85,
+            "clan": {
+                "tag": "#GGJ98L0G",
+                "name": "império royale",
+                "badgeId": 16000035
+            }
         },
         {
             "tag": "#20V9UYJLL9",
             "name": "Natsuki✨丢失的",
             "expLevel": 36,
             "eloRating": 2212,
-            "rank": 82,
+            "rank": 86,
             "clan": {
                 "tag": "#R90PVU2L",
                 "name": "idk",
@@ -924,7 +972,7 @@
             "name": "ZZZ",
             "expLevel": 82,
             "eloRating": 2212,
-            "rank": 83,
+            "rank": 87,
             "clan": {
                 "tag": "#GJG8P0UJ",
                 "name": "火鸡味锅巴",
@@ -936,26 +984,14 @@
             "name": "ViniViniツ",
             "expLevel": 86,
             "eloRating": 2212,
-            "rank": 84
-        },
-        {
-            "tag": "#RL2LYG9G",
-            "name": "C.A RYAN",
-            "expLevel": 80,
-            "eloRating": 2211,
-            "rank": 85,
-            "clan": {
-                "tag": "#LLCQ0RJ2",
-                "name": "Clã do Ancião 2",
-                "badgeId": 16000058
-            }
+            "rank": 88
         },
         {
             "tag": "#VQPQ202U2",
             "name": "Maia ✨",
             "expLevel": 24,
             "eloRating": 2210,
-            "rank": 86,
+            "rank": 89,
             "clan": {
                 "tag": "#GC8CLQ8R",
                 "name": "mini",
@@ -963,23 +999,18 @@
             }
         },
         {
-            "tag": "#PVV22CYU",
-            "name": "ALEX!✨️",
-            "expLevel": 81,
-            "eloRating": 2210,
-            "rank": 87,
-            "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
-                "badgeId": 16000034
-            }
+            "tag": "#P22CL00G8",
+            "name": "RUINDADE PURA☯️",
+            "expLevel": 76,
+            "eloRating": 2209,
+            "rank": 90
         },
         {
             "tag": "#CJGL0PQCR",
             "name": "Star Prince™",
             "expLevel": 21,
             "eloRating": 2208,
-            "rank": 88,
+            "rank": 91,
             "clan": {
                 "tag": "#QYLCJ09J",
                 "name": "Space E-Sports",
@@ -991,7 +1022,7 @@
             "name": "L.A",
             "expLevel": 47,
             "eloRating": 2203,
-            "rank": 89,
+            "rank": 92,
             "clan": {
                 "tag": "#GRJC20CP",
                 "name": "NOVA STORMS",
@@ -1003,14 +1034,14 @@
             "name": "Ruan™",
             "expLevel": 77,
             "eloRating": 2193,
-            "rank": 90
+            "rank": 93
         },
         {
             "tag": "#VG0V0Y2LJ",
             "name": "CG│Vague✨️安之",
             "expLevel": 65,
             "eloRating": 2186,
-            "rank": 91,
+            "rank": 94,
             "clan": {
                 "tag": "#QCGJ0VYU",
                 "name": "Cross Guild",
@@ -1022,7 +1053,7 @@
             "name": "meu nome é bond",
             "expLevel": 74,
             "eloRating": 2185,
-            "rank": 92,
+            "rank": 95,
             "clan": {
                 "tag": "#GV2CV8RY",
                 "name": "Lágrimas de Fé",
@@ -1034,18 +1065,30 @@
             "name": "Dav¡ Macedo",
             "expLevel": 73,
             "eloRating": 2185,
-            "rank": 93
+            "rank": 96
         },
         {
-            "tag": "#PVRL0CYP",
-            "name": "GONWgN",
-            "expLevel": 66,
-            "eloRating": 2183,
-            "rank": 94,
+            "tag": "#JCG2GQ900",
+            "name": "LEV nakzzm23",
+            "expLevel": 82,
+            "eloRating": 2184,
+            "rank": 97,
             "clan": {
-                "tag": "#RYUJ9JGJ",
-                "name": "!Gon",
-                "badgeId": 16000020
+                "tag": "#29P2RYP",
+                "name": "Green team",
+                "badgeId": 16000035
+            }
+        },
+        {
+            "tag": "#QRUVLRYR9",
+            "name": "⭐z_Ilumina_z⭐",
+            "expLevel": 76,
+            "eloRating": 2183,
+            "rank": 98,
+            "clan": {
+                "tag": "#GJQVVVYJ",
+                "name": "OitavasDeFinal",
+                "badgeId": 16000146
             }
         },
         {
@@ -1053,61 +1096,18 @@
             "name": "Sky Hilande",
             "expLevel": 73,
             "eloRating": 2183,
-            "rank": 95
+            "rank": 99
         },
         {
             "tag": "#29R0VJQ0J",
             "name": "Felipe",
             "expLevel": 76,
             "eloRating": 2180,
-            "rank": 96,
+            "rank": 100,
             "clan": {
                 "tag": "#GCVLUYPR",
                 "name": "família clash#@",
                 "badgeId": 16000058
-            }
-        },
-        {
-            "tag": "#2LQU0JRR",
-            "name": "Tanjo, o anjo",
-            "expLevel": 83,
-            "eloRating": 2179,
-            "rank": 97,
-            "clan": {
-                "tag": "#GJPJJPYP",
-                "name": "BIM",
-                "badgeId": 16000132
-            }
-        },
-        {
-            "tag": "#P22CL00G8",
-            "name": "RUINDADE PURA☯️",
-            "expLevel": 76,
-            "eloRating": 2179,
-            "rank": 98
-        },
-        {
-            "tag": "#2082JJJY0",
-            "name": "YT: NANDO CLASH",
-            "expLevel": 90,
-            "eloRating": 2164,
-            "rank": 99,
-            "clan": {
-                "tag": "#LUR2GU9R",
-                "name": "Mó Pazz.. ⸙",
-                "badgeId": 16000075
-            }
-        },
-        {
-            "tag": "#82J20R8C",
-            "name": "Davizinnrx",
-            "expLevel": 87,
-            "eloRating": 2159,
-            "rank": 100,
-            "clan": {
-                "tag": "#29P2RYP",
-                "name": "Green team",
-                "badgeId": 16000035
             }
         }
     ],
@@ -1116,5 +1116,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-23T17:15:22"
+    "collected_at": "2026-12-23T17:54:16"
 }
