@@ -180,12 +180,7 @@
             "name": "Alemão",
             "expLevel": 88,
             "eloRating": 2526,
-            "rank": 16,
-            "clan": {
-                "tag": "#RYCGYQYP",
-                "name": "Gestão LiFe",
-                "badgeId": 16000058
-            }
+            "rank": 16
         },
         {
             "tag": "#U890Q9UQ",
@@ -255,27 +250,27 @@
             "rank": 22
         },
         {
-            "tag": "#PGRQC08R0",
-            "name": "TEF丨Sub ™✨Kun",
-            "expLevel": 86,
-            "eloRating": 2488,
-            "rank": 23,
-            "clan": {
-                "tag": "#GU0JYQRL",
-                "name": "Kn",
-                "badgeId": 16000139
-            }
-        },
-        {
             "tag": "#V9R8LJ08R",
             "name": "Emma❤️Palestine",
             "expLevel": 75,
-            "eloRating": 2464,
-            "rank": 24,
+            "eloRating": 2493,
+            "rank": 23,
             "clan": {
                 "tag": "#YJLYVJGU",
                 "name": "BRASIL",
                 "badgeId": 16000058
+            }
+        },
+        {
+            "tag": "#PGRQC08R0",
+            "name": "TEF丨Sub ™✨Kun",
+            "expLevel": 86,
+            "eloRating": 2488,
+            "rank": 24,
+            "clan": {
+                "tag": "#GU0JYQRL",
+                "name": "Kn",
+                "badgeId": 16000139
             }
         },
         {
@@ -927,11 +922,23 @@
             "rank": 83
         },
         {
+            "tag": "#Q98LUJG8",
+            "name": "Crusher",
+            "expLevel": 74,
+            "eloRating": 2211,
+            "rank": 84,
+            "clan": {
+                "tag": "#R82RC200",
+                "name": "Leões do Brasil",
+                "badgeId": 16000034
+            }
+        },
+        {
             "tag": "#CJGL0PQCR",
             "name": "Star Prince™",
             "expLevel": 21,
             "eloRating": 2208,
-            "rank": 84,
+            "rank": 85,
             "clan": {
                 "tag": "#QYLCJ09J",
                 "name": "Space E-Sports",
@@ -943,14 +950,14 @@
             "name": "Ruan™",
             "expLevel": 77,
             "eloRating": 2193,
-            "rank": 85
+            "rank": 86
         },
         {
             "tag": "#80YPLV9G0",
             "name": "SCANOR™☀️",
             "expLevel": 79,
             "eloRating": 2186,
-            "rank": 86,
+            "rank": 87,
             "clan": {
                 "tag": "#GJP9UVY9",
                 "name": "ArrancaDream",
@@ -962,19 +969,12 @@
             "name": "Igor",
             "expLevel": 45,
             "eloRating": 2183,
-            "rank": 87,
+            "rank": 88,
             "clan": {
                 "tag": "#J9RGU2U9",
                 "name": "Furia Guarani",
                 "badgeId": 16000009
             }
-        },
-        {
-            "tag": "#2R09LUYPQ",
-            "name": "Lucas.xit✨之安神",
-            "expLevel": 80,
-            "eloRating": 2172,
-            "rank": 88
         },
         {
             "tag": "#2082JJJY0",
@@ -1008,11 +1008,23 @@
             }
         },
         {
+            "tag": "#JCG2GQ900",
+            "name": "LEV nakzzm23",
+            "expLevel": 82,
+            "eloRating": 2153,
+            "rank": 92,
+            "clan": {
+                "tag": "#29P2RYP",
+                "name": "Green team",
+                "badgeId": 16000035
+            }
+        },
+        {
             "tag": "#2YL2YYGPL",
             "name": "Klinker",
             "expLevel": 64,
             "eloRating": 2153,
-            "rank": 92,
+            "rank": 93,
             "clan": {
                 "tag": "#LGRUCVJV",
                 "name": "Adultos Juniors",
@@ -1024,7 +1036,7 @@
             "name": "CG│Vague✨️安之",
             "expLevel": 65,
             "eloRating": 2153,
-            "rank": 93,
+            "rank": 94,
             "clan": {
                 "tag": "#GC8GP08G",
                 "name": "Crown League",
@@ -1036,7 +1048,7 @@
             "name": "12R l Kieran❄️",
             "expLevel": 81,
             "eloRating": 2153,
-            "rank": 94,
+            "rank": 95,
             "clan": {
                 "tag": "#GJRUV9PR",
                 "name": "Twelve Rounds",
@@ -1048,7 +1060,7 @@
             "name": "ZZZ",
             "expLevel": 82,
             "eloRating": 2152,
-            "rank": 95,
+            "rank": 96,
             "clan": {
                 "tag": "#GJG8P0UJ",
                 "name": "火鸡味锅巴",
@@ -1060,14 +1072,14 @@
             "name": "寒い HONORATO² 愛",
             "expLevel": 76,
             "eloRating": 2151,
-            "rank": 96
+            "rank": 97
         },
         {
             "tag": "#8P9RPRPVU",
             "name": "JEAN MCR",
             "expLevel": 81,
             "eloRating": 2151,
-            "rank": 97,
+            "rank": 98,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -1075,35 +1087,18 @@
             }
         },
         {
+            "tag": "#2R09LUYPQ",
+            "name": "Lucas.xit✨之安神",
+            "expLevel": 80,
+            "eloRating": 2143,
+            "rank": 99
+        },
+        {
             "tag": "#9Q22R8UYJ",
             "name": "Black Ghoster",
             "expLevel": 71,
             "eloRating": 2127,
-            "rank": 98
-        },
-        {
-            "tag": "#V8VU8P920",
-            "name": "JAJATIKTOK",
-            "expLevel": 60,
-            "eloRating": 2127,
-            "rank": 99,
-            "clan": {
-                "tag": "#YVCQLR08",
-                "name": "1⁰ lugar sempre",
-                "badgeId": 16000058
-            }
-        },
-        {
-            "tag": "#JCG2GQ900",
-            "name": "LEV nakzzm23",
-            "expLevel": 82,
-            "eloRating": 2124,
-            "rank": 100,
-            "clan": {
-                "tag": "#29P2RYP",
-                "name": "Green team",
-                "badgeId": 16000035
-            }
+            "rank": 100
         }
     ],
     "paging": {
@@ -1111,5 +1106,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-23T03:32:01"
+    "collected_at": "2026-12-23T03:57:18"
 }
