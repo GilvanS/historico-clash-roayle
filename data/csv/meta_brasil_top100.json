@@ -226,30 +226,18 @@
             "rank": 20
         },
         {
-            "tag": "#2CJJ2LY9Y",
-            "name": "LEO_-KIRA",
-            "expLevel": 73,
-            "eloRating": 2538,
-            "rank": 21,
-            "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
-                "badgeId": 16000034
-            }
-        },
-        {
             "tag": "#PLCGGYU99",
             "name": "Alemão",
             "expLevel": 88,
             "eloRating": 2526,
-            "rank": 22
+            "rank": 21
         },
         {
             "tag": "#J9V0CP2L",
             "name": "TTK:vitin_loon",
             "expLevel": 73,
             "eloRating": 2523,
-            "rank": 23,
+            "rank": 22,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -261,7 +249,7 @@
             "name": "RyanCamilo:)",
             "expLevel": 67,
             "eloRating": 2521,
-            "rank": 24,
+            "rank": 23,
             "clan": {
                 "tag": "#9QV0LU2Y",
                 "name": "EquipeBr",
@@ -273,7 +261,7 @@
             "name": "Luizito",
             "expLevel": 1,
             "eloRating": 2520,
-            "rank": 25,
+            "rank": 24,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -285,6 +273,18 @@
             "name": "Luiz✨️おい",
             "expLevel": 75,
             "eloRating": 2502,
+            "rank": 25,
+            "clan": {
+                "tag": "#G89QUY2P",
+                "name": "GUERREIROS PT",
+                "badgeId": 16000034
+            }
+        },
+        {
+            "tag": "#2CJJ2LY9Y",
+            "name": "LEO_-KIRA",
+            "expLevel": 73,
+            "eloRating": 2500,
             "rank": 26,
             "clan": {
                 "tag": "#G89QUY2P",
@@ -528,27 +528,27 @@
             }
         },
         {
-            "tag": "#2LQU0JRR",
-            "name": "Tanjo, o anjo",
-            "expLevel": 83,
-            "eloRating": 2331,
-            "rank": 47,
-            "clan": {
-                "tag": "#GJPJJPYP",
-                "name": "BIM",
-                "badgeId": 16000132
-            }
-        },
-        {
             "tag": "#R0CJP0YRC",
             "name": "Natan™✨杰克",
             "expLevel": 79,
-            "eloRating": 2328,
-            "rank": 48,
+            "eloRating": 2332,
+            "rank": 47,
             "clan": {
                 "tag": "#RLPG98G0",
                 "name": "União ™",
                 "badgeId": 16000003
+            }
+        },
+        {
+            "tag": "#2LQU0JRR",
+            "name": "Tanjo, o anjo",
+            "expLevel": 83,
+            "eloRating": 2331,
+            "rank": 48,
+            "clan": {
+                "tag": "#GJPJJPYP",
+                "name": "BIM",
+                "badgeId": 16000132
             }
         },
         {
@@ -1136,5 +1136,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-24T03:44:48"
+    "collected_at": "2026-12-24T04:07:35"
 }
