@@ -267,11 +267,35 @@
             }
         },
         {
+            "tag": "#GCLQQUJPG",
+            "name": "suya",
+            "expLevel": 40,
+            "eloRating": 2538,
+            "rank": 24,
+            "clan": {
+                "tag": "#G09JGV8L",
+                "name": "fskエージェント",
+                "badgeId": 16000126
+            }
+        },
+        {
+            "tag": "#9G28ULYR",
+            "name": "Lucas✨杰克",
+            "expLevel": 90,
+            "eloRating": 2529,
+            "rank": 25,
+            "clan": {
+                "tag": "#JL888YJ2",
+                "name": "Shockcrown",
+                "badgeId": 16000060
+            }
+        },
+        {
             "tag": "#UR90J2YUU",
             "name": "老板 Ι GT’宙斯",
             "expLevel": 74,
             "eloRating": 2527,
-            "rank": 24,
+            "rank": 26,
             "clan": {
                 "tag": "#QUQGJCY8",
                 "name": "Titãs da Arena",
@@ -283,7 +307,7 @@
             "name": "dzinnz♥️イエス・キリス",
             "expLevel": 78,
             "eloRating": 2522,
-            "rank": 25,
+            "rank": 27,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -295,7 +319,7 @@
             "name": "Natan™✨杰克",
             "expLevel": 79,
             "eloRating": 2521,
-            "rank": 26,
+            "rank": 28,
             "clan": {
                 "tag": "#RLPG98G0",
                 "name": "União ™",
@@ -307,7 +331,7 @@
             "name": "RyanCamilo:)",
             "expLevel": 67,
             "eloRating": 2521,
-            "rank": 27,
+            "rank": 29,
             "clan": {
                 "tag": "#9QV0LU2Y",
                 "name": "EquipeBr",
@@ -319,7 +343,7 @@
             "name": "Luizito",
             "expLevel": 1,
             "eloRating": 2520,
-            "rank": 28,
+            "rank": 30,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -331,7 +355,7 @@
             "name": "AK✨THE BOSS ™",
             "expLevel": 30,
             "eloRating": 2516,
-            "rank": 29,
+            "rank": 31,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -343,7 +367,7 @@
             "name": "Luiz✨️おい",
             "expLevel": 75,
             "eloRating": 2515,
-            "rank": 30,
+            "rank": 32,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -355,7 +379,7 @@
             "name": "Prince™",
             "expLevel": 80,
             "eloRating": 2513,
-            "rank": 31,
+            "rank": 33,
             "clan": {
                 "tag": "#QYLCJ09J",
                 "name": "Space E-Sports",
@@ -367,7 +391,7 @@
             "name": "Dznn7™⚡",
             "expLevel": 73,
             "eloRating": 2513,
-            "rank": 32,
+            "rank": 34,
             "clan": {
                 "tag": "#QCGJ0VYU",
                 "name": "Cross Guild",
@@ -375,23 +399,11 @@
             }
         },
         {
-            "tag": "#GCLQQUJPG",
-            "name": "suya",
-            "expLevel": 40,
-            "eloRating": 2510,
-            "rank": 33,
-            "clan": {
-                "tag": "#G09JGV8L",
-                "name": "fskエージェント",
-                "badgeId": 16000126
-            }
-        },
-        {
             "tag": "#UCJPCJ88Y",
             "name": "アラン",
             "expLevel": 65,
             "eloRating": 2506,
-            "rank": 34,
+            "rank": 35,
             "clan": {
                 "tag": "#JL888YJ2",
                 "name": "Shockcrown",
@@ -403,23 +415,11 @@
             "name": "dzinnz✨忍耐",
             "expLevel": 76,
             "eloRating": 2504,
-            "rank": 35,
+            "rank": 36,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
                 "badgeId": 16000044
-            }
-        },
-        {
-            "tag": "#9G28ULYR",
-            "name": "Lucas✨杰克",
-            "expLevel": 90,
-            "eloRating": 2500,
-            "rank": 36,
-            "clan": {
-                "tag": "#JL888YJ2",
-                "name": "Shockcrown",
-                "badgeId": 16000060
             }
         },
         {
@@ -1141,5 +1141,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-26T04:05:09"
+    "collected_at": "2026-12-26T05:10:49"
 }
