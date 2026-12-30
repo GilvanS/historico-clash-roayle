@@ -991,27 +991,27 @@
             }
         },
         {
-            "tag": "#JUQ299RY9",
-            "name": "DGonçalo™",
-            "expLevel": 75,
-            "eloRating": 2448,
-            "rank": 86,
-            "clan": {
-                "tag": "#G0RJ2GVL",
-                "name": "LIVE ON YT/TTK",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#U2URPGUU",
             "name": "《BNZ》Lucas",
             "expLevel": 85,
             "eloRating": 2447,
-            "rank": 87,
+            "rank": 86,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
                 "badgeId": 16000044
+            }
+        },
+        {
+            "tag": "#LQ2CGYQ",
+            "name": "NOVA l NINJA™",
+            "expLevel": 71,
+            "eloRating": 2444,
+            "rank": 87,
+            "clan": {
+                "tag": "#2CRP0URJ",
+                "name": "OsDeSorte",
+                "badgeId": 16000170
             }
         },
         {
@@ -1118,23 +1118,11 @@
             }
         },
         {
-            "tag": "#RL2LYG9G",
-            "name": "C.A RYAN",
-            "expLevel": 80,
-            "eloRating": 2421,
-            "rank": 97,
-            "clan": {
-                "tag": "#LLCQ0RJ2",
-                "name": "Clã do Ancião 2",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#QJGVCYR",
             "name": "shadowking",
             "expLevel": 86,
             "eloRating": 2421,
-            "rank": 98,
+            "rank": 97,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -1146,7 +1134,7 @@
             "name": "AnÓnImO",
             "expLevel": 77,
             "eloRating": 2421,
-            "rank": 99,
+            "rank": 98,
             "clan": {
                 "tag": "#PURY9GVY",
                 "name": "LDN E-SPORTS",
@@ -1158,11 +1146,23 @@
             "name": "12R l Kieran❄️",
             "expLevel": 81,
             "eloRating": 2420,
-            "rank": 100,
+            "rank": 99,
             "clan": {
                 "tag": "#GJRUV9PR",
                 "name": "Twelve Rounds",
                 "badgeId": 16000013
+            }
+        },
+        {
+            "tag": "#9GP0CLLJP",
+            "name": "AlphaLightt✨",
+            "expLevel": 76,
+            "eloRating": 2419,
+            "rank": 100,
+            "clan": {
+                "tag": "#J9VU9YYR",
+                "name": "Exit Music",
+                "badgeId": 16000134
             }
         }
     ],
@@ -1171,5 +1171,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-30T06:50:18"
+    "collected_at": "2026-12-30T07:14:46"
 }
