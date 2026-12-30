@@ -729,7 +729,12 @@
             "name": "Mr Dubstep",
             "expLevel": 90,
             "eloRating": 2525,
-            "rank": 63
+            "rank": 63,
+            "clan": {
+                "tag": "#G2JRGJ2P",
+                "name": "Lethal Crown",
+                "badgeId": 16000014
+            }
         },
         {
             "tag": "#20UGVRP2CY",
@@ -974,23 +979,11 @@
             }
         },
         {
-            "tag": "#8P9RPRPVU",
-            "name": "JEAN MCR",
-            "expLevel": 81,
-            "eloRating": 2450,
-            "rank": 85,
-            "clan": {
-                "tag": "#G89QUY2P",
-                "name": "GUERREIROS PT",
-                "badgeId": 16000058
-            }
-        },
-        {
             "tag": "#UR800PJCU",
             "name": "⚡️guga emote⚡️",
             "expLevel": 60,
             "eloRating": 2450,
-            "rank": 86,
+            "rank": 85,
             "clan": {
                 "tag": "#GGL9J2VL",
                 "name": "Fahad Verse",
@@ -1002,7 +995,7 @@
             "name": "DGonçalo™",
             "expLevel": 75,
             "eloRating": 2448,
-            "rank": 87,
+            "rank": 86,
             "clan": {
                 "tag": "#G0RJ2GVL",
                 "name": "LIVE ON YT/TTK",
@@ -1014,7 +1007,7 @@
             "name": "《BNZ》Lucas",
             "expLevel": 85,
             "eloRating": 2447,
-            "rank": 88,
+            "rank": 87,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -1026,7 +1019,7 @@
             "name": "Ak Yex✨Zlq",
             "expLevel": 88,
             "eloRating": 2444,
-            "rank": 89,
+            "rank": 88,
             "clan": {
                 "tag": "#GUYRCU28",
                 "name": "querosekiçu",
@@ -1038,7 +1031,7 @@
             "name": "João™",
             "expLevel": 72,
             "eloRating": 2441,
-            "rank": 90,
+            "rank": 89,
             "clan": {
                 "tag": "#J2Q90L20",
                 "name": "neurose",
@@ -1050,7 +1043,7 @@
             "name": "Lemon❤️✨",
             "expLevel": 1,
             "eloRating": 2440,
-            "rank": 91,
+            "rank": 90,
             "clan": {
                 "tag": "#GC9PP0RP",
                 "name": "TT: cane_961 ✨✨",
@@ -1062,7 +1055,7 @@
             "name": "Lucas.xit✨之安神",
             "expLevel": 80,
             "eloRating": 2438,
-            "rank": 92,
+            "rank": 91,
             "clan": {
                 "tag": "#GGJ98L0G",
                 "name": "império royale",
@@ -1074,7 +1067,7 @@
             "name": "XF Miguel Jr 信仰",
             "expLevel": 59,
             "eloRating": 2436,
-            "rank": 93,
+            "rank": 92,
             "clan": {
                 "tag": "#GQUJR9GC",
                 "name": "CKY - UK",
@@ -1086,7 +1079,7 @@
             "name": "NW ABRAÃO",
             "expLevel": 78,
             "eloRating": 2426,
-            "rank": 94,
+            "rank": 93,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -1098,18 +1091,30 @@
             "name": "Tauz",
             "expLevel": 83,
             "eloRating": 2422,
-            "rank": 95
+            "rank": 94
         },
         {
             "tag": "#U8VLJVVUQ",
             "name": "EROS⚡",
             "expLevel": 42,
             "eloRating": 2422,
-            "rank": 96,
+            "rank": 95,
             "clan": {
                 "tag": "#JYC2PRGV",
                 "name": "Loon did 911",
                 "badgeId": 16000179
+            }
+        },
+        {
+            "tag": "#QQRYV8UGJ",
+            "name": "M│K̶r̶a̶t̶o̶s̶⚡",
+            "expLevel": 79,
+            "eloRating": 2421,
+            "rank": 96,
+            "clan": {
+                "tag": "#GJ0LYGQQ",
+                "name": "Maculados BR",
+                "badgeId": 16000002
             }
         },
         {
@@ -1166,5 +1171,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2026-12-30T04:40:35"
+    "collected_at": "2026-12-30T06:04:22"
 }
