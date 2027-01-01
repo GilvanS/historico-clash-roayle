@@ -61,11 +61,23 @@
             }
         },
         {
+            "tag": "#PYY2QGLVY",
+            "name": "Marcos",
+            "expLevel": 70,
+            "eloRating": 3210,
+            "rank": 6,
+            "clan": {
+                "tag": "#JLQ0PPCP",
+                "name": "SOLO IL GALA",
+                "badgeId": 16000012
+            }
+        },
+        {
             "tag": "#290VGG28",
             "name": "YT PedroTm CR",
             "expLevel": 84,
             "eloRating": 3210,
-            "rank": 6,
+            "rank": 7,
             "clan": {
                 "tag": "#JL888YJ2",
                 "name": "Shockcrown",
@@ -77,7 +89,7 @@
             "name": "Ak makima✨Zlq",
             "expLevel": 60,
             "eloRating": 3190,
-            "rank": 7,
+            "rank": 8,
             "clan": {
                 "tag": "#RQPVLRLU",
                 "name": "yexpaneleiro",
@@ -89,7 +101,7 @@
             "name": "kamikaze✨小小罗",
             "expLevel": 67,
             "eloRating": 3088,
-            "rank": 8,
+            "rank": 9,
             "clan": {
                 "tag": "#RPVPURRJ",
                 "name": "QuantuM FluX",
@@ -101,7 +113,7 @@
             "name": "Wallace",
             "expLevel": 90,
             "eloRating": 3042,
-            "rank": 9,
+            "rank": 10,
             "clan": {
                 "tag": "#JL888YJ2",
                 "name": "Shockcrown",
@@ -113,7 +125,7 @@
             "name": "NK ManoGolfinho",
             "expLevel": 73,
             "eloRating": 3024,
-            "rank": 10,
+            "rank": 11,
             "clan": {
                 "tag": "#JL888YJ2",
                 "name": "Shockcrown",
@@ -125,7 +137,7 @@
             "name": "AK✨THE BOSS ™",
             "expLevel": 30,
             "eloRating": 3017,
-            "rank": 11,
+            "rank": 12,
             "clan": {
                 "tag": "#RPVPURRJ",
                 "name": "QuantuM FluX",
@@ -137,14 +149,14 @@
             "name": "PedroBaguncinha",
             "expLevel": 80,
             "eloRating": 3015,
-            "rank": 12
+            "rank": 13
         },
         {
             "tag": "#PLCGGYU99",
             "name": "Alemão",
             "expLevel": 88,
             "eloRating": 3009,
-            "rank": 13,
+            "rank": 14,
             "clan": {
                 "tag": "#RPVPURRJ",
                 "name": "QuantuM FluX",
@@ -156,7 +168,7 @@
             "name": "Lamine yamal 友ッ",
             "expLevel": 81,
             "eloRating": 3006,
-            "rank": 14,
+            "rank": 15,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -168,30 +180,18 @@
             "name": "Luiz✨️おい",
             "expLevel": 75,
             "eloRating": 3006,
-            "rank": 15
+            "rank": 16
         },
         {
             "tag": "#CCP2J000R",
             "name": "YT: Rafinha CR",
             "expLevel": 81,
             "eloRating": 3000,
-            "rank": 16,
+            "rank": 17,
             "clan": {
                 "tag": "#QCGJ0VYU",
                 "name": "Cross Guild",
                 "badgeId": 16000060
-            }
-        },
-        {
-            "tag": "#PYY2QGLVY",
-            "name": "Marcos",
-            "expLevel": 70,
-            "eloRating": 2960,
-            "rank": 17,
-            "clan": {
-                "tag": "#JLQ0PPCP",
-                "name": "SOLO IL GALA",
-                "badgeId": 16000012
             }
         },
         {
@@ -465,12 +465,7 @@
             "name": "Lemon❤️✨",
             "expLevel": 1,
             "eloRating": 2726,
-            "rank": 41,
-            "clan": {
-                "tag": "#J8VRRG8L",
-                "name": "Rigged Royale",
-                "badgeId": 16000032
-            }
+            "rank": 41
         },
         {
             "tag": "#208C8LPYJC",
@@ -932,7 +927,12 @@
             "name": "EROS⚡",
             "expLevel": 42,
             "eloRating": 2549,
-            "rank": 82
+            "rank": 82,
+            "clan": {
+                "tag": "#JYC2PRGV",
+                "name": "Loon did 911",
+                "badgeId": 16000179
+            }
         },
         {
             "tag": "#CVJ89V8Q8",
@@ -1156,5 +1156,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2027-01-01T06:18:17"
+    "collected_at": "2027-01-01T07:05:44"
 }
