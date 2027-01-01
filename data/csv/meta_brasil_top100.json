@@ -127,9 +127,9 @@
             "eloRating": 3017,
             "rank": 11,
             "clan": {
-                "tag": "#RYCGYQYP",
-                "name": "Gestão LiFe",
-                "badgeId": 16000058
+                "tag": "#RPVPURRJ",
+                "name": "QuantuM FluX",
+                "badgeId": 16000011
             }
         },
         {
@@ -144,7 +144,12 @@
             "name": "Alemão",
             "expLevel": 88,
             "eloRating": 3009,
-            "rank": 13
+            "rank": 13,
+            "clan": {
+                "tag": "#RPVPURRJ",
+                "name": "QuantuM FluX",
+                "badgeId": 16000011
+            }
         },
         {
             "tag": "#GJ2L2QQP9",
@@ -181,7 +186,7 @@
             "tag": "#PYY2QGLVY",
             "name": "Marcos",
             "expLevel": 70,
-            "eloRating": 2941,
+            "eloRating": 2960,
             "rank": 17,
             "clan": {
                 "tag": "#JLQ0PPCP",
@@ -456,11 +461,23 @@
             }
         },
         {
+            "tag": "#VJ2JU9P0V",
+            "name": "Lemon❤️✨",
+            "expLevel": 1,
+            "eloRating": 2726,
+            "rank": 41,
+            "clan": {
+                "tag": "#J8VRRG8L",
+                "name": "Rigged Royale",
+                "badgeId": 16000032
+            }
+        },
+        {
             "tag": "#208C8LPYJC",
             "name": "Tauz",
             "expLevel": 83,
             "eloRating": 2721,
-            "rank": 41,
+            "rank": 42,
             "clan": {
                 "tag": "#YQJRU8Y9",
                 "name": "FOX",
@@ -472,14 +489,14 @@
             "name": "Secret",
             "expLevel": 1,
             "eloRating": 2720,
-            "rank": 42
+            "rank": 43
         },
         {
             "tag": "#20CQCY9LP9",
             "name": "Ak Sinistro✨Zlq",
             "expLevel": 63,
             "eloRating": 2718,
-            "rank": 43,
+            "rank": 44,
             "clan": {
                 "tag": "#L9VRJ",
                 "name": "Calalas España",
@@ -491,7 +508,7 @@
             "name": "suya",
             "expLevel": 40,
             "eloRating": 2712,
-            "rank": 44,
+            "rank": 45,
             "clan": {
                 "tag": "#J9RGVL2U",
                 "name": "Sandstorm BR",
@@ -503,23 +520,11 @@
             "name": "老板 Ι GT’宙斯",
             "expLevel": 74,
             "eloRating": 2709,
-            "rank": 45,
+            "rank": 46,
             "clan": {
                 "tag": "#QUQGJCY8",
                 "name": "Titãs da Arena",
                 "badgeId": 16000152
-            }
-        },
-        {
-            "tag": "#Y9VQC9UPG",
-            "name": "TG I Guwice™",
-            "expLevel": 81,
-            "eloRating": 2707,
-            "rank": 46,
-            "clan": {
-                "tag": "#CUPQC88",
-                "name": "ILLUMINATI",
-                "badgeId": 16000008
             }
         },
         {
@@ -578,11 +583,23 @@
             "rank": 51
         },
         {
+            "tag": "#Y9VQC9UPG",
+            "name": "TG I Guwice™",
+            "expLevel": 81,
+            "eloRating": 2677,
+            "rank": 52,
+            "clan": {
+                "tag": "#CUPQC88",
+                "name": "ILLUMINATI",
+                "badgeId": 16000008
+            }
+        },
+        {
             "tag": "#YR2J20UPJ",
             "name": "guga❤ice",
             "expLevel": 73,
             "eloRating": 2675,
-            "rank": 52,
+            "rank": 53,
             "clan": {
                 "tag": "#G89QUY2P",
                 "name": "GUERREIROS PT",
@@ -594,7 +611,7 @@
             "name": "LEGENDARY❤️POKI",
             "expLevel": 70,
             "eloRating": 2674,
-            "rank": 53,
+            "rank": 54,
             "clan": {
                 "tag": "#RL0YJUGP",
                 "name": "Desertores",
@@ -606,23 +623,11 @@
             "name": "anonycooper",
             "expLevel": 80,
             "eloRating": 2666,
-            "rank": 54,
+            "rank": 55,
             "clan": {
                 "tag": "#J9VUCU9C",
                 "name": "peak clashers",
                 "badgeId": 16000077
-            }
-        },
-        {
-            "tag": "#VJ2JU9P0V",
-            "name": "Lemon❤️✨",
-            "expLevel": 1,
-            "eloRating": 2665,
-            "rank": 55,
-            "clan": {
-                "tag": "#J8VRRG8L",
-                "name": "Rigged Royale",
-                "badgeId": 16000032
             }
         },
         {
@@ -1151,5 +1156,5 @@
             "after": "eyJwb3MiOjEwMH0"
         }
     },
-    "collected_at": "2027-01-01T04:56:45"
+    "collected_at": "2027-01-01T06:18:17"
 }
